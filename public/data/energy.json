@@ -1,0 +1,5882 @@
+[
+  {
+    "iso3": "ARG",
+    "year": 2000,
+    "energyTwh": 703.635,
+    "electricityTwh": 90.2,
+    "energyPerGdp": 1.312
+  },
+  {
+    "iso3": "ARG",
+    "year": 2001,
+    "energyTwh": 687.341,
+    "electricityTwh": 91.89,
+    "energyPerGdp": 1.335
+  },
+  {
+    "iso3": "ARG",
+    "year": 2002,
+    "energyTwh": 658.151,
+    "electricityTwh": 90.51,
+    "energyPerGdp": 1.429
+  },
+  {
+    "iso3": "ARG",
+    "year": 2003,
+    "energyTwh": 704.758,
+    "electricityTwh": 97.1,
+    "energyPerGdp": 1.401
+  },
+  {
+    "iso3": "ARG",
+    "year": 2004,
+    "energyTwh": 751.157,
+    "electricityTwh": 103.73,
+    "energyPerGdp": 1.365
+  },
+  {
+    "iso3": "ARG",
+    "year": 2005,
+    "energyTwh": 796.367,
+    "electricityTwh": 109.63,
+    "energyPerGdp": 1.325
+  },
+  {
+    "iso3": "ARG",
+    "year": 2006,
+    "energyTwh": 836.059,
+    "electricityTwh": 115.79,
+    "energyPerGdp": 1.282
+  },
+  {
+    "iso3": "ARG",
+    "year": 2007,
+    "energyTwh": 869.076,
+    "electricityTwh": 121.12,
+    "energyPerGdp": 1.216
+  },
+  {
+    "iso3": "ARG",
+    "year": 2008,
+    "energyTwh": 879.072,
+    "electricityTwh": 127.39,
+    "energyPerGdp": 1.177
+  },
+  {
+    "iso3": "ARG",
+    "year": 2009,
+    "energyTwh": 852.154,
+    "electricityTwh": 128.48,
+    "energyPerGdp": 1.207
+  },
+  {
+    "iso3": "ARG",
+    "year": 2010,
+    "energyTwh": 882.268,
+    "electricityTwh": 134.6,
+    "energyPerGdp": 1.123
+  },
+  {
+    "iso3": "ARG",
+    "year": 2011,
+    "energyTwh": 907.376,
+    "electricityTwh": 139.16,
+    "energyPerGdp": 1.083
+  },
+  {
+    "iso3": "ARG",
+    "year": 2012,
+    "energyTwh": 944.132,
+    "electricityTwh": 143.63,
+    "energyPerGdp": 1.139
+  },
+  {
+    "iso3": "ARG",
+    "year": 2013,
+    "energyTwh": 1009.449,
+    "electricityTwh": 147.51,
+    "energyPerGdp": 1.189
+  },
+  {
+    "iso3": "ARG",
+    "year": 2014,
+    "energyTwh": 993.008,
+    "electricityTwh": 148.4,
+    "energyPerGdp": 1.2
+  },
+  {
+    "iso3": "ARG",
+    "year": 2015,
+    "energyTwh": 1009.992,
+    "electricityTwh": 154.38,
+    "energyPerGdp": 1.188
+  },
+  {
+    "iso3": "ARG",
+    "year": 2016,
+    "energyTwh": 1005.722,
+    "electricityTwh": 156.7,
+    "energyPerGdp": 1.208
+  },
+  {
+    "iso3": "ARG",
+    "year": 2017,
+    "energyTwh": 996.988,
+    "electricityTwh": 156.07,
+    "energyPerGdp": 1.165
+  },
+  {
+    "iso3": "ARG",
+    "year": 2018,
+    "energyTwh": 986.055,
+    "electricityTwh": 156.34,
+    "energyPerGdp": 1.183
+  },
+  {
+    "iso3": "ARG",
+    "year": 2019,
+    "energyTwh": 925.658,
+    "electricityTwh": 150.22,
+    "energyPerGdp": 1.133
+  },
+  {
+    "iso3": "ARG",
+    "year": 2020,
+    "energyTwh": 863.972,
+    "electricityTwh": 149.35,
+    "energyPerGdp": 1.174
+  },
+  {
+    "iso3": "AUS",
+    "year": 2000,
+    "energyTwh": 1305.26,
+    "electricityTwh": 216.83,
+    "energyPerGdp": 1.886
+  },
+  {
+    "iso3": "AUS",
+    "year": 2001,
+    "energyTwh": 1315.385,
+    "electricityTwh": 224.26,
+    "energyPerGdp": 1.843
+  },
+  {
+    "iso3": "AUS",
+    "year": 2002,
+    "energyTwh": 1341.745,
+    "electricityTwh": 223.49,
+    "energyPerGdp": 1.796
+  },
+  {
+    "iso3": "AUS",
+    "year": 2003,
+    "energyTwh": 1360.862,
+    "electricityTwh": 225.95,
+    "energyPerGdp": 1.757
+  },
+  {
+    "iso3": "AUS",
+    "year": 2004,
+    "energyTwh": 1404.444,
+    "electricityTwh": 229.23,
+    "energyPerGdp": 1.734
+  },
+  {
+    "iso3": "AUS",
+    "year": 2005,
+    "energyTwh": 1410.35,
+    "electricityTwh": 230.74,
+    "energyPerGdp": 1.679
+  },
+  {
+    "iso3": "AUS",
+    "year": 2006,
+    "energyTwh": 1470.838,
+    "electricityTwh": 237.99,
+    "energyPerGdp": 1.697
+  },
+  {
+    "iso3": "AUS",
+    "year": 2007,
+    "energyTwh": 1506.167,
+    "electricityTwh": 243.19,
+    "energyPerGdp": 1.653
+  },
+  {
+    "iso3": "AUS",
+    "year": 2008,
+    "energyTwh": 1531.745,
+    "electricityTwh": 245.38,
+    "energyPerGdp": 1.633
+  },
+  {
+    "iso3": "AUS",
+    "year": 2009,
+    "energyTwh": 1509.545,
+    "electricityTwh": 249.9,
+    "energyPerGdp": 1.567
+  },
+  {
+    "iso3": "AUS",
+    "year": 2010,
+    "energyTwh": 1508.838,
+    "electricityTwh": 250.97,
+    "energyPerGdp": 1.518
+  },
+  {
+    "iso3": "AUS",
+    "year": 2011,
+    "energyTwh": 1558.602,
+    "electricityTwh": 256.28,
+    "energyPerGdp": 1.522
+  },
+  {
+    "iso3": "AUS",
+    "year": 2012,
+    "energyTwh": 1536.113,
+    "electricityTwh": 250.66,
+    "energyPerGdp": 1.446
+  },
+  {
+    "iso3": "AUS",
+    "year": 2013,
+    "energyTwh": 1555.586,
+    "electricityTwh": 249.56,
+    "energyPerGdp": 1.432
+  },
+  {
+    "iso3": "AUS",
+    "year": 2014,
+    "energyTwh": 1566.458,
+    "electricityTwh": 247.65,
+    "energyPerGdp": 1.406
+  },
+  {
+    "iso3": "AUS",
+    "year": 2015,
+    "energyTwh": 1601.626,
+    "electricityTwh": 253.99,
+    "energyPerGdp": 1.406
+  },
+  {
+    "iso3": "AUS",
+    "year": 2016,
+    "energyTwh": 1606.889,
+    "electricityTwh": 258.23,
+    "energyPerGdp": 1.373
+  },
+  {
+    "iso3": "AUS",
+    "year": 2017,
+    "energyTwh": 1602.028,
+    "electricityTwh": 258.97,
+    "energyPerGdp": 1.337
+  },
+  {
+    "iso3": "AUS",
+    "year": 2018,
+    "energyTwh": 1625.908,
+    "electricityTwh": 262.63,
+    "energyPerGdp": 1.32
+  },
+  {
+    "iso3": "AUS",
+    "year": 2019,
+    "energyTwh": 1680.293,
+    "electricityTwh": 265.9,
+    "energyPerGdp": 1.338
+  },
+  {
+    "iso3": "AUS",
+    "year": 2020,
+    "energyTwh": 1585.412,
+    "electricityTwh": 265.15,
+    "energyPerGdp": 1.287
+  },
+  {
+    "iso3": "AUT",
+    "year": 2000,
+    "energyTwh": 395.171,
+    "electricityTwh": 58.27,
+    "energyPerGdp": 1.409
+  },
+  {
+    "iso3": "AUT",
+    "year": 2001,
+    "energyTwh": 406.593,
+    "electricityTwh": 61.2,
+    "energyPerGdp": 1.425
+  },
+  {
+    "iso3": "AUT",
+    "year": 2002,
+    "energyTwh": 406.828,
+    "electricityTwh": 61.33,
+    "energyPerGdp": 1.397
+  },
+  {
+    "iso3": "AUT",
+    "year": 2003,
+    "energyTwh": 407.704,
+    "electricityTwh": 63.58,
+    "energyPerGdp": 1.384
+  },
+  {
+    "iso3": "AUT",
+    "year": 2004,
+    "energyTwh": 422.457,
+    "electricityTwh": 64.93,
+    "energyPerGdp": 1.391
+  },
+  {
+    "iso3": "AUT",
+    "year": 2005,
+    "energyTwh": 431.35,
+    "electricityTwh": 66.99,
+    "energyPerGdp": 1.385
+  },
+  {
+    "iso3": "AUT",
+    "year": 2006,
+    "energyTwh": 425.865,
+    "electricityTwh": 68.55,
+    "energyPerGdp": 1.318
+  },
+  {
+    "iso3": "AUT",
+    "year": 2007,
+    "energyTwh": 420.066,
+    "electricityTwh": 68.85,
+    "energyPerGdp": 1.249
+  },
+  {
+    "iso3": "AUT",
+    "year": 2008,
+    "energyTwh": 424.56,
+    "electricityTwh": 69.24,
+    "energyPerGdp": 1.238
+  },
+  {
+    "iso3": "AUT",
+    "year": 2009,
+    "energyTwh": 409.772,
+    "electricityTwh": 66.99,
+    "energyPerGdp": 1.238
+  },
+  {
+    "iso3": "AUT",
+    "year": 2010,
+    "energyTwh": 421.558,
+    "electricityTwh": 70.26,
+    "energyPerGdp": 1.244
+  },
+  {
+    "iso3": "AUT",
+    "year": 2011,
+    "energyTwh": 395.869,
+    "electricityTwh": 70.4,
+    "energyPerGdp": 1.132
+  },
+  {
+    "iso3": "AUT",
+    "year": 2012,
+    "energyTwh": 414.402,
+    "electricityTwh": 71.45,
+    "energyPerGdp": 1.177
+  },
+  {
+    "iso3": "AUT",
+    "year": 2013,
+    "energyTwh": 410.852,
+    "electricityTwh": 71.82,
+    "energyPerGdp": 1.167
+  },
+  {
+    "iso3": "AUT",
+    "year": 2014,
+    "energyTwh": 394.889,
+    "electricityTwh": 70.82,
+    "energyPerGdp": 1.114
+  },
+  {
+    "iso3": "AUT",
+    "year": 2015,
+    "energyTwh": 396.383,
+    "electricityTwh": 71.84,
+    "energyPerGdp": 1.107
+  },
+  {
+    "iso3": "AUT",
+    "year": 2016,
+    "energyTwh": 409.651,
+    "electricityTwh": 72.03,
+    "energyPerGdp": 1.122
+  },
+  {
+    "iso3": "AUT",
+    "year": 2017,
+    "energyTwh": 417.569,
+    "electricityTwh": 73.64,
+    "energyPerGdp": 1.118
+  },
+  {
+    "iso3": "AUT",
+    "year": 2018,
+    "energyTwh": 408.402,
+    "electricityTwh": 73.62,
+    "energyPerGdp": 1.068
+  },
+  {
+    "iso3": "AUT",
+    "year": 2019,
+    "energyTwh": 427.96,
+    "electricityTwh": 73.82,
+    "energyPerGdp": 1.102
+  },
+  {
+    "iso3": "AUT",
+    "year": 2020,
+    "energyTwh": 400.144,
+    "electricityTwh": 71.23,
+    "energyPerGdp": 1.101
+  },
+  {
+    "iso3": "BGD",
+    "year": 2000,
+    "energyTwh": 136.255,
+    "electricityTwh": 15.94,
+    "energyPerGdp": 0.678
+  },
+  {
+    "iso3": "BGD",
+    "year": 2001,
+    "energyTwh": 155.691,
+    "electricityTwh": 17.38,
+    "energyPerGdp": 0.73
+  },
+  {
+    "iso3": "BGD",
+    "year": 2002,
+    "energyTwh": 156.245,
+    "electricityTwh": 18.95,
+    "energyPerGdp": 0.69
+  },
+  {
+    "iso3": "BGD",
+    "year": 2003,
+    "energyTwh": 165.108,
+    "electricityTwh": 20.07,
+    "energyPerGdp": 0.681
+  },
+  {
+    "iso3": "BGD",
+    "year": 2004,
+    "energyTwh": 175.497,
+    "electricityTwh": 25.13,
+    "energyPerGdp": 0.674
+  },
+  {
+    "iso3": "BGD",
+    "year": 2005,
+    "energyTwh": 190.247,
+    "electricityTwh": 26.96,
+    "energyPerGdp": 0.679
+  },
+  {
+    "iso3": "BGD",
+    "year": 2006,
+    "energyTwh": 205.884,
+    "electricityTwh": 30.16,
+    "energyPerGdp": 0.679
+  },
+  {
+    "iso3": "BGD",
+    "year": 2007,
+    "energyTwh": 211.754,
+    "electricityTwh": 30.99,
+    "energyPerGdp": 0.647
+  },
+  {
+    "iso3": "BGD",
+    "year": 2008,
+    "energyTwh": 222.951,
+    "electricityTwh": 34.23,
+    "energyPerGdp": 0.638
+  },
+  {
+    "iso3": "BGD",
+    "year": 2009,
+    "energyTwh": 245.344,
+    "electricityTwh": 37.23,
+    "energyPerGdp": 0.658
+  },
+  {
+    "iso3": "BGD",
+    "year": 2010,
+    "energyTwh": 251.074,
+    "electricityTwh": 40.86,
+    "energyPerGdp": 0.628
+  },
+  {
+    "iso3": "BGD",
+    "year": 2011,
+    "energyTwh": 271.629,
+    "electricityTwh": 44.22,
+    "energyPerGdp": 0.63
+  },
+  {
+    "iso3": "BGD",
+    "year": 2012,
+    "energyTwh": 295.028,
+    "electricityTwh": 48.62,
+    "energyPerGdp": 0.644
+  },
+  {
+    "iso3": "BGD",
+    "year": 2013,
+    "energyTwh": 306.577,
+    "electricityTwh": 53.34,
+    "energyPerGdp": 0.631
+  },
+  {
+    "iso3": "BGD",
+    "year": 2014,
+    "energyTwh": 318.558,
+    "electricityTwh": 58.32,
+    "energyPerGdp": 0.616
+  },
+  {
+    "iso3": "BGD",
+    "year": 2015,
+    "energyTwh": 385.102,
+    "electricityTwh": 62.67,
+    "energyPerGdp": 0.698
+  },
+  {
+    "iso3": "BGD",
+    "year": 2016,
+    "energyTwh": 386.701,
+    "electricityTwh": 72.91,
+    "energyPerGdp": 0.656
+  },
+  {
+    "iso3": "BGD",
+    "year": 2017,
+    "energyTwh": 402.965,
+    "electricityTwh": 78.11,
+    "energyPerGdp": 0.639
+  },
+  {
+    "iso3": "BGD",
+    "year": 2018,
+    "energyTwh": 430.288,
+    "electricityTwh": 83.93,
+    "energyPerGdp": 0.634
+  },
+  {
+    "iso3": "BGD",
+    "year": 2019,
+    "energyTwh": 482.562,
+    "electricityTwh": 91.9,
+    "energyPerGdp": 0.673
+  },
+  {
+    "iso3": "BGD",
+    "year": 2020,
+    "energyTwh": 457.447,
+    "electricityTwh": 92.13,
+    "energyPerGdp": 0.606
+  },
+  {
+    "iso3": "BEL",
+    "year": 2000,
+    "energyTwh": 743.348,
+    "electricityTwh": 87.12,
+    "energyPerGdp": 2.15
+  },
+  {
+    "iso3": "BEL",
+    "year": 2001,
+    "energyTwh": 736.859,
+    "electricityTwh": 87.74,
+    "energyPerGdp": 2.111
+  },
+  {
+    "iso3": "BEL",
+    "year": 2002,
+    "energyTwh": 733.474,
+    "electricityTwh": 88.53,
+    "energyPerGdp": 2.062
+  },
+  {
+    "iso3": "BEL",
+    "year": 2003,
+    "energyTwh": 761.691,
+    "electricityTwh": 89.98,
+    "energyPerGdp": 2.122
+  },
+  {
+    "iso3": "BEL",
+    "year": 2004,
+    "energyTwh": 764.62,
+    "electricityTwh": 90.69,
+    "energyPerGdp": 2.053
+  },
+  {
+    "iso3": "BEL",
+    "year": 2005,
+    "energyTwh": 756.118,
+    "electricityTwh": 90.68,
+    "energyPerGdp": 1.985
+  },
+  {
+    "iso3": "BEL",
+    "year": 2006,
+    "energyTwh": 758.241,
+    "electricityTwh": 93.5,
+    "energyPerGdp": 1.94
+  },
+  {
+    "iso3": "BEL",
+    "year": 2007,
+    "energyTwh": 763.469,
+    "electricityTwh": 93.59,
+    "energyPerGdp": 1.886
+  },
+  {
+    "iso3": "BEL",
+    "year": 2008,
+    "energyTwh": 775.734,
+    "electricityTwh": 93.66,
+    "energyPerGdp": 1.9
+  },
+  {
+    "iso3": "BEL",
+    "year": 2009,
+    "energyTwh": 715.849,
+    "electricityTwh": 87.92,
+    "energyPerGdp": 1.792
+  },
+  {
+    "iso3": "BEL",
+    "year": 2010,
+    "energyTwh": 764.788,
+    "electricityTwh": 93.59,
+    "energyPerGdp": 1.86
+  },
+  {
+    "iso3": "BEL",
+    "year": 2011,
+    "energyTwh": 713.712,
+    "electricityTwh": 91.82,
+    "energyPerGdp": 1.696
+  },
+  {
+    "iso3": "BEL",
+    "year": 2012,
+    "energyTwh": 684.939,
+    "electricityTwh": 91.45,
+    "energyPerGdp": 1.615
+  },
+  {
+    "iso3": "BEL",
+    "year": 2013,
+    "energyTwh": 701.919,
+    "electricityTwh": 91.59,
+    "energyPerGdp": 1.648
+  },
+  {
+    "iso3": "BEL",
+    "year": 2014,
+    "energyTwh": 650.851,
+    "electricityTwh": 88.8,
+    "energyPerGdp": 1.504
+  },
+  {
+    "iso3": "BEL",
+    "year": 2015,
+    "energyTwh": 657.427,
+    "electricityTwh": 89.43,
+    "energyPerGdp": 1.489
+  },
+  {
+    "iso3": "BEL",
+    "year": 2016,
+    "energyTwh": 709.509,
+    "electricityTwh": 90.49,
+    "energyPerGdp": 1.587
+  },
+  {
+    "iso3": "BEL",
+    "year": 2017,
+    "energyTwh": 716.042,
+    "electricityTwh": 91.36,
+    "energyPerGdp": 1.576
+  },
+  {
+    "iso3": "BEL",
+    "year": 2018,
+    "energyTwh": 714.205,
+    "electricityTwh": 91.2,
+    "energyPerGdp": 1.544
+  },
+  {
+    "iso3": "BEL",
+    "year": 2019,
+    "energyTwh": 738.369,
+    "electricityTwh": 90.84,
+    "energyPerGdp": 1.561
+  },
+  {
+    "iso3": "BEL",
+    "year": 2020,
+    "energyTwh": 663.906,
+    "electricityTwh": 87.96,
+    "energyPerGdp": 1.483
+  },
+  {
+    "iso3": "BRA",
+    "year": 2000,
+    "energyTwh": 2364.255,
+    "electricityTwh": 391.92,
+    "energyPerGdp": 1.359
+  },
+  {
+    "iso3": "BRA",
+    "year": 2001,
+    "energyTwh": 2304.051,
+    "electricityTwh": 366.4,
+    "energyPerGdp": 1.29
+  },
+  {
+    "iso3": "BRA",
+    "year": 2002,
+    "energyTwh": 2351.535,
+    "electricityTwh": 382.28,
+    "energyPerGdp": 1.263
+  },
+  {
+    "iso3": "BRA",
+    "year": 2003,
+    "energyTwh": 2386.334,
+    "electricityTwh": 402.58,
+    "energyPerGdp": 1.253
+  },
+  {
+    "iso3": "BRA",
+    "year": 2004,
+    "energyTwh": 2503.373,
+    "electricityTwh": 424.87,
+    "energyPerGdp": 1.228
+  },
+  {
+    "iso3": "BRA",
+    "year": 2005,
+    "energyTwh": 2569.063,
+    "electricityTwh": 442.11,
+    "energyPerGdp": 1.207
+  },
+  {
+    "iso3": "BRA",
+    "year": 2006,
+    "energyTwh": 2641.583,
+    "electricityTwh": 460.61,
+    "energyPerGdp": 1.179
+  },
+  {
+    "iso3": "BRA",
+    "year": 2007,
+    "energyTwh": 2810.543,
+    "electricityTwh": 483.98,
+    "energyPerGdp": 1.168
+  },
+  {
+    "iso3": "BRA",
+    "year": 2008,
+    "energyTwh": 2936.354,
+    "electricityTwh": 505.39,
+    "energyPerGdp": 1.147
+  },
+  {
+    "iso3": "BRA",
+    "year": 2009,
+    "energyTwh": 2925.52,
+    "electricityTwh": 506.15,
+    "energyPerGdp": 1.13
+  },
+  {
+    "iso3": "BRA",
+    "year": 2010,
+    "energyTwh": 3188.735,
+    "electricityTwh": 550.45,
+    "energyPerGdp": 1.131
+  },
+  {
+    "iso3": "BRA",
+    "year": 2011,
+    "energyTwh": 3316.323,
+    "electricityTwh": 567.65,
+    "energyPerGdp": 1.117
+  },
+  {
+    "iso3": "BRA",
+    "year": 2012,
+    "energyTwh": 3408.335,
+    "electricityTwh": 592.76,
+    "energyPerGdp": 1.127
+  },
+  {
+    "iso3": "BRA",
+    "year": 2013,
+    "energyTwh": 3500.955,
+    "electricityTwh": 611.16,
+    "energyPerGdp": 1.123
+  },
+  {
+    "iso3": "BRA",
+    "year": 2014,
+    "energyTwh": 3575.635,
+    "electricityTwh": 624.33,
+    "energyPerGdp": 1.142
+  },
+  {
+    "iso3": "BRA",
+    "year": 2015,
+    "energyTwh": 3535.438,
+    "electricityTwh": 615.64,
+    "energyPerGdp": 1.17
+  },
+  {
+    "iso3": "BRA",
+    "year": 2016,
+    "energyTwh": 3451.454,
+    "electricityTwh": 619.68,
+    "energyPerGdp": 1.181
+  },
+  {
+    "iso3": "BRA",
+    "year": 2017,
+    "energyTwh": 3477.629,
+    "electricityTwh": 625.67,
+    "energyPerGdp": 1.175
+  },
+  {
+    "iso3": "BRA",
+    "year": 2018,
+    "energyTwh": 3486.378,
+    "electricityTwh": 636.37,
+    "energyPerGdp": 1.157
+  },
+  {
+    "iso3": "BRA",
+    "year": 2019,
+    "energyTwh": 3567.019,
+    "electricityTwh": 658.29,
+    "energyPerGdp": 1.169
+  },
+  {
+    "iso3": "BRA",
+    "year": 2020,
+    "energyTwh": 3422.429,
+    "electricityTwh": 653.48,
+    "energyPerGdp": 1.16
+  },
+  {
+    "iso3": "CAN",
+    "year": 2000,
+    "energyTwh": 3647.49,
+    "electricityTwh": 567.99,
+    "energyPerGdp": 3.206
+  },
+  {
+    "iso3": "CAN",
+    "year": 2001,
+    "energyTwh": 3572.098,
+    "electricityTwh": 565.46,
+    "energyPerGdp": 3.076
+  },
+  {
+    "iso3": "CAN",
+    "year": 2002,
+    "energyTwh": 3693.393,
+    "electricityTwh": 578.48,
+    "energyPerGdp": 3.078
+  },
+  {
+    "iso3": "CAN",
+    "year": 2003,
+    "energyTwh": 3711.021,
+    "electricityTwh": 582.53,
+    "energyPerGdp": 3.03
+  },
+  {
+    "iso3": "CAN",
+    "year": 2004,
+    "energyTwh": 3768.068,
+    "electricityTwh": 587.97,
+    "energyPerGdp": 2.977
+  },
+  {
+    "iso3": "CAN",
+    "year": 2005,
+    "energyTwh": 3796.704,
+    "electricityTwh": 596.65,
+    "energyPerGdp": 2.898
+  },
+  {
+    "iso3": "CAN",
+    "year": 2006,
+    "energyTwh": 3669.61,
+    "electricityTwh": 589.32,
+    "energyPerGdp": 2.722
+  },
+  {
+    "iso3": "CAN",
+    "year": 2007,
+    "energyTwh": 3918.65,
+    "electricityTwh": 603.24,
+    "energyPerGdp": 2.84
+  },
+  {
+    "iso3": "CAN",
+    "year": 2008,
+    "energyTwh": 3871.871,
+    "electricityTwh": 602.95,
+    "energyPerGdp": 2.77
+  },
+  {
+    "iso3": "CAN",
+    "year": 2009,
+    "energyTwh": 3720.504,
+    "electricityTwh": 580.25,
+    "energyPerGdp": 2.735
+  },
+  {
+    "iso3": "CAN",
+    "year": 2010,
+    "energyTwh": 3760.554,
+    "electricityTwh": 582.01,
+    "energyPerGdp": 2.674
+  },
+  {
+    "iso3": "CAN",
+    "year": 2011,
+    "energyTwh": 3900.117,
+    "electricityTwh": 601.59,
+    "energyPerGdp": 2.682
+  },
+  {
+    "iso3": "CAN",
+    "year": 2012,
+    "energyTwh": 3901.693,
+    "electricityTwh": 589.79,
+    "energyPerGdp": 2.637
+  },
+  {
+    "iso3": "CAN",
+    "year": 2013,
+    "energyTwh": 4004.351,
+    "electricityTwh": 603.81,
+    "energyPerGdp": 2.644
+  },
+  {
+    "iso3": "CAN",
+    "year": 2014,
+    "energyTwh": 4009.156,
+    "electricityTwh": 607.36,
+    "energyPerGdp": 2.574
+  },
+  {
+    "iso3": "CAN",
+    "year": 2015,
+    "energyTwh": 4021.453,
+    "electricityTwh": 601.55,
+    "energyPerGdp": 2.565
+  },
+  {
+    "iso3": "CAN",
+    "year": 2016,
+    "energyTwh": 3973.037,
+    "electricityTwh": 603.33,
+    "energyPerGdp": 2.509
+  },
+  {
+    "iso3": "CAN",
+    "year": 2017,
+    "energyTwh": 4026.635,
+    "electricityTwh": 607.11,
+    "energyPerGdp": 2.467
+  },
+  {
+    "iso3": "CAN",
+    "year": 2018,
+    "energyTwh": 4082.489,
+    "electricityTwh": 613,
+    "energyPerGdp": 2.434
+  },
+  {
+    "iso3": "CAN",
+    "year": 2019,
+    "energyTwh": 4059.989,
+    "electricityTwh": 608.62,
+    "energyPerGdp": 2.376
+  },
+  {
+    "iso3": "CAN",
+    "year": 2020,
+    "energyTwh": 3834.944,
+    "electricityTwh": 598.25,
+    "energyPerGdp": 2.364
+  },
+  {
+    "iso3": "CHN",
+    "year": 2000,
+    "energyTwh": 11800.284,
+    "electricityTwh": 1346.85,
+    "energyPerGdp": 1.982
+  },
+  {
+    "iso3": "CHN",
+    "year": 2001,
+    "energyTwh": 12470.063,
+    "electricityTwh": 1472.19,
+    "energyPerGdp": 1.97
+  },
+  {
+    "iso3": "CHN",
+    "year": 2002,
+    "energyTwh": 13580.491,
+    "electricityTwh": 1645.61,
+    "energyPerGdp": 1.993
+  },
+  {
+    "iso3": "CHN",
+    "year": 2003,
+    "energyTwh": 15818.756,
+    "electricityTwh": 1903.22,
+    "energyPerGdp": 2.182
+  },
+  {
+    "iso3": "CHN",
+    "year": 2004,
+    "energyTwh": 18509.137,
+    "electricityTwh": 2197.23,
+    "energyPerGdp": 2.364
+  },
+  {
+    "iso3": "CHN",
+    "year": 2005,
+    "energyTwh": 21027.164,
+    "electricityTwh": 2494.08,
+    "energyPerGdp": 2.444
+  },
+  {
+    "iso3": "CHN",
+    "year": 2006,
+    "energyTwh": 23048.334,
+    "electricityTwh": 2858.84,
+    "energyPerGdp": 2.429
+  },
+  {
+    "iso3": "CHN",
+    "year": 2007,
+    "energyTwh": 25049.576,
+    "electricityTwh": 3271.23,
+    "energyPerGdp": 2.418
+  },
+  {
+    "iso3": "CHN",
+    "year": 2008,
+    "energyTwh": 26020.463,
+    "electricityTwh": 3482.96,
+    "energyPerGdp": 2.409
+  },
+  {
+    "iso3": "CHN",
+    "year": 2009,
+    "energyTwh": 27158.898,
+    "electricityTwh": 3703.26,
+    "energyPerGdp": 2.347
+  },
+  {
+    "iso3": "CHN",
+    "year": 2010,
+    "energyTwh": 29055.609,
+    "electricityTwh": 4193.65,
+    "energyPerGdp": 2.26
+  },
+  {
+    "iso3": "CHN",
+    "year": 2011,
+    "energyTwh": 31336.537,
+    "electricityTwh": 4700.28,
+    "energyPerGdp": 2.289
+  },
+  {
+    "iso3": "CHN",
+    "year": 2012,
+    "energyTwh": 32624.18,
+    "electricityTwh": 4976.76,
+    "energyPerGdp": 2.208
+  },
+  {
+    "iso3": "CHN",
+    "year": 2013,
+    "energyTwh": 33852.566,
+    "electricityTwh": 5420.4,
+    "energyPerGdp": 2.126
+  },
+  {
+    "iso3": "CHN",
+    "year": 2014,
+    "energyTwh": 34729.066,
+    "electricityTwh": 5783.04,
+    "energyPerGdp": 2.03
+  },
+  {
+    "iso3": "CHN",
+    "year": 2015,
+    "energyTwh": 35135.988,
+    "electricityTwh": 5802.14,
+    "energyPerGdp": 1.92
+  },
+  {
+    "iso3": "CHN",
+    "year": 2016,
+    "energyTwh": 35277.711,
+    "electricityTwh": 6120.44,
+    "energyPerGdp": 1.805
+  },
+  {
+    "iso3": "CHN",
+    "year": 2017,
+    "energyTwh": 36649.383,
+    "electricityTwh": 6591.39,
+    "energyPerGdp": 1.754
+  },
+  {
+    "iso3": "CHN",
+    "year": 2018,
+    "energyTwh": 38409.82,
+    "electricityTwh": 7150.92,
+    "energyPerGdp": 1.723
+  },
+  {
+    "iso3": "CHN",
+    "year": 2019,
+    "energyTwh": 40188.723,
+    "electricityTwh": 7486.63,
+    "energyPerGdp": 1.701
+  },
+  {
+    "iso3": "CHN",
+    "year": 2020,
+    "energyTwh": 41493.891,
+    "electricityTwh": 7762.03,
+    "energyPerGdp": 1.718
+  },
+  {
+    "iso3": "DNK",
+    "year": 2000,
+    "energyTwh": 236.519,
+    "electricityTwh": 36.51,
+    "energyPerGdp": 1.135
+  },
+  {
+    "iso3": "DNK",
+    "year": 2001,
+    "energyTwh": 237.217,
+    "electricityTwh": 36.97,
+    "energyPerGdp": 1.123
+  },
+  {
+    "iso3": "DNK",
+    "year": 2002,
+    "energyTwh": 236.755,
+    "electricityTwh": 37.03,
+    "energyPerGdp": 1.109
+  },
+  {
+    "iso3": "DNK",
+    "year": 2003,
+    "energyTwh": 255.233,
+    "electricityTwh": 37.42,
+    "energyPerGdp": 1.184
+  },
+  {
+    "iso3": "DNK",
+    "year": 2004,
+    "energyTwh": 241.652,
+    "electricityTwh": 37.37,
+    "energyPerGdp": 1.086
+  },
+  {
+    "iso3": "DNK",
+    "year": 2005,
+    "energyTwh": 233.617,
+    "electricityTwh": 37.45,
+    "energyPerGdp": 1.02
+  },
+  {
+    "iso3": "DNK",
+    "year": 2006,
+    "energyTwh": 255.481,
+    "electricityTwh": 38.51,
+    "energyPerGdp": 1.067
+  },
+  {
+    "iso3": "DNK",
+    "year": 2007,
+    "energyTwh": 243.401,
+    "electricityTwh": 38.19,
+    "energyPerGdp": 1.002
+  },
+  {
+    "iso3": "DNK",
+    "year": 2008,
+    "energyTwh": 234.872,
+    "electricityTwh": 37.93,
+    "energyPerGdp": 0.966
+  },
+  {
+    "iso3": "DNK",
+    "year": 2009,
+    "energyTwh": 220.807,
+    "electricityTwh": 36.58,
+    "energyPerGdp": 0.95
+  },
+  {
+    "iso3": "DNK",
+    "year": 2010,
+    "energyTwh": 235.977,
+    "electricityTwh": 37.61,
+    "energyPerGdp": 0.991
+  },
+  {
+    "iso3": "DNK",
+    "year": 2011,
+    "energyTwh": 220.975,
+    "electricityTwh": 36.43,
+    "energyPerGdp": 0.91
+  },
+  {
+    "iso3": "DNK",
+    "year": 2012,
+    "energyTwh": 205.243,
+    "electricityTwh": 35.78,
+    "energyPerGdp": 0.844
+  },
+  {
+    "iso3": "DNK",
+    "year": 2013,
+    "energyTwh": 211.702,
+    "electricityTwh": 35.69,
+    "energyPerGdp": 0.862
+  },
+  {
+    "iso3": "DNK",
+    "year": 2014,
+    "energyTwh": 203.564,
+    "electricityTwh": 34.89,
+    "energyPerGdp": 0.816
+  },
+  {
+    "iso3": "DNK",
+    "year": 2015,
+    "energyTwh": 198.975,
+    "electricityTwh": 34.69,
+    "energyPerGdp": 0.779
+  },
+  {
+    "iso3": "DNK",
+    "year": 2016,
+    "energyTwh": 201.601,
+    "electricityTwh": 35.46,
+    "energyPerGdp": 0.765
+  },
+  {
+    "iso3": "DNK",
+    "year": 2017,
+    "energyTwh": 202.984,
+    "electricityTwh": 35.46,
+    "energyPerGdp": 0.749
+  },
+  {
+    "iso3": "DNK",
+    "year": 2018,
+    "energyTwh": 200.117,
+    "electricityTwh": 35.43,
+    "energyPerGdp": 0.724
+  },
+  {
+    "iso3": "DNK",
+    "year": 2019,
+    "energyTwh": 216.802,
+    "electricityTwh": 35.18,
+    "energyPerGdp": 0.772
+  },
+  {
+    "iso3": "DNK",
+    "year": 2020,
+    "energyTwh": 192.166,
+    "electricityTwh": 35.46,
+    "energyPerGdp": 0.699
+  },
+  {
+    "iso3": "EGY",
+    "year": 2000,
+    "energyTwh": 568.533,
+    "electricityTwh": 73.17,
+    "energyPerGdp": 1.28
+  },
+  {
+    "iso3": "EGY",
+    "year": 2001,
+    "energyTwh": 593.314,
+    "electricityTwh": 80.5,
+    "energyPerGdp": 1.247
+  },
+  {
+    "iso3": "EGY",
+    "year": 2002,
+    "energyTwh": 610.244,
+    "electricityTwh": 85.45,
+    "energyPerGdp": 1.216
+  },
+  {
+    "iso3": "EGY",
+    "year": 2003,
+    "energyTwh": 645.992,
+    "electricityTwh": 91.27,
+    "energyPerGdp": 1.222
+  },
+  {
+    "iso3": "EGY",
+    "year": 2004,
+    "energyTwh": 682.054,
+    "electricityTwh": 97.55,
+    "energyPerGdp": 1.214
+  },
+  {
+    "iso3": "EGY",
+    "year": 2005,
+    "energyTwh": 699.417,
+    "electricityTwh": 104.16,
+    "energyPerGdp": 1.165
+  },
+  {
+    "iso3": "EGY",
+    "year": 2006,
+    "energyTwh": 736.644,
+    "electricityTwh": 111.31,
+    "energyPerGdp": 1.133
+  },
+  {
+    "iso3": "EGY",
+    "year": 2007,
+    "energyTwh": 784.579,
+    "electricityTwh": 119.3,
+    "energyPerGdp": 1.1
+  },
+  {
+    "iso3": "EGY",
+    "year": 2008,
+    "energyTwh": 831.838,
+    "electricityTwh": 127.9,
+    "energyPerGdp": 1.073
+  },
+  {
+    "iso3": "EGY",
+    "year": 2009,
+    "energyTwh": 861.671,
+    "electricityTwh": 133.33,
+    "energyPerGdp": 1.036
+  },
+  {
+    "iso3": "EGY",
+    "year": 2010,
+    "energyTwh": 895.112,
+    "electricityTwh": 142.99,
+    "energyPerGdp": 0.996
+  },
+  {
+    "iso3": "EGY",
+    "year": 2011,
+    "energyTwh": 941.574,
+    "electricityTwh": 147.98,
+    "energyPerGdp": 1.02
+  },
+  {
+    "iso3": "EGY",
+    "year": 2012,
+    "energyTwh": 979.905,
+    "electricityTwh": 162.44,
+    "energyPerGdp": 1.031
+  },
+  {
+    "iso3": "EGY",
+    "year": 2013,
+    "energyTwh": 973.269,
+    "electricityTwh": 164.68,
+    "energyPerGdp": 0.989
+  },
+  {
+    "iso3": "EGY",
+    "year": 2014,
+    "energyTwh": 961.972,
+    "electricityTwh": 170.56,
+    "energyPerGdp": 0.929
+  },
+  {
+    "iso3": "EGY",
+    "year": 2015,
+    "energyTwh": 976.108,
+    "electricityTwh": 181.14,
+    "energyPerGdp": 0.904
+  },
+  {
+    "iso3": "EGY",
+    "year": 2016,
+    "energyTwh": 1030.261,
+    "electricityTwh": 187.92,
+    "energyPerGdp": 0.919
+  },
+  {
+    "iso3": "EGY",
+    "year": 2017,
+    "energyTwh": 1070.745,
+    "electricityTwh": 192.87,
+    "energyPerGdp": 0.925
+  },
+  {
+    "iso3": "EGY",
+    "year": 2018,
+    "energyTwh": 1071.346,
+    "electricityTwh": 198.82,
+    "energyPerGdp": 0.878
+  },
+  {
+    "iso3": "EGY",
+    "year": 2019,
+    "energyTwh": 1048.579,
+    "electricityTwh": 199.78,
+    "energyPerGdp": 0.813
+  },
+  {
+    "iso3": "EGY",
+    "year": 2020,
+    "energyTwh": 986.905,
+    "electricityTwh": 197.18,
+    "energyPerGdp": 0.755
+  },
+  {
+    "iso3": "FRA",
+    "year": 2000,
+    "energyTwh": 3117.909,
+    "electricityTwh": 463.08,
+    "energyPerGdp": 1.535
+  },
+  {
+    "iso3": "FRA",
+    "year": 2001,
+    "energyTwh": 3143.046,
+    "electricityTwh": 474.21,
+    "energyPerGdp": 1.513
+  },
+  {
+    "iso3": "FRA",
+    "year": 2002,
+    "energyTwh": 3118.919,
+    "electricityTwh": 474.21,
+    "energyPerGdp": 1.48
+  },
+  {
+    "iso3": "FRA",
+    "year": 2003,
+    "energyTwh": 3153.042,
+    "electricityTwh": 492.72,
+    "energyPerGdp": 1.48
+  },
+  {
+    "iso3": "FRA",
+    "year": 2004,
+    "energyTwh": 3180.13,
+    "electricityTwh": 504.39,
+    "energyPerGdp": 1.448
+  },
+  {
+    "iso3": "FRA",
+    "year": 2005,
+    "energyTwh": 3154.079,
+    "electricityTwh": 508.81,
+    "energyPerGdp": 1.409
+  },
+  {
+    "iso3": "FRA",
+    "year": 2006,
+    "energyTwh": 3128.931,
+    "electricityTwh": 503.96,
+    "energyPerGdp": 1.362
+  },
+  {
+    "iso3": "FRA",
+    "year": 2007,
+    "energyTwh": 3075.79,
+    "electricityTwh": 505.03,
+    "energyPerGdp": 1.306
+  },
+  {
+    "iso3": "FRA",
+    "year": 2008,
+    "energyTwh": 3084.845,
+    "electricityTwh": 518.99,
+    "energyPerGdp": 1.306
+  },
+  {
+    "iso3": "FRA",
+    "year": 2009,
+    "energyTwh": 2908.91,
+    "electricityTwh": 502.94,
+    "energyPerGdp": 1.267
+  },
+  {
+    "iso3": "FRA",
+    "year": 2010,
+    "energyTwh": 3001.231,
+    "electricityTwh": 531.65,
+    "energyPerGdp": 1.281
+  },
+  {
+    "iso3": "FRA",
+    "year": 2011,
+    "energyTwh": 2897.71,
+    "electricityTwh": 511.24,
+    "energyPerGdp": 1.211
+  },
+  {
+    "iso3": "FRA",
+    "year": 2012,
+    "energyTwh": 2894.858,
+    "electricityTwh": 523.06,
+    "energyPerGdp": 1.206
+  },
+  {
+    "iso3": "FRA",
+    "year": 2013,
+    "energyTwh": 2925.053,
+    "electricityTwh": 528.29,
+    "energyPerGdp": 1.211
+  },
+  {
+    "iso3": "FRA",
+    "year": 2014,
+    "energyTwh": 2797.782,
+    "electricityTwh": 499.12,
+    "energyPerGdp": 1.148
+  },
+  {
+    "iso3": "FRA",
+    "year": 2015,
+    "energyTwh": 2823.427,
+    "electricityTwh": 510.08,
+    "energyPerGdp": 1.145
+  },
+  {
+    "iso3": "FRA",
+    "year": 2016,
+    "energyTwh": 2766.597,
+    "electricityTwh": 517.34,
+    "energyPerGdp": 1.11
+  },
+  {
+    "iso3": "FRA",
+    "year": 2017,
+    "energyTwh": 2756.229,
+    "electricityTwh": 515.61,
+    "energyPerGdp": 1.081
+  },
+  {
+    "iso3": "FRA",
+    "year": 2018,
+    "energyTwh": 2790.429,
+    "electricityTwh": 513.27,
+    "energyPerGdp": 1.075
+  },
+  {
+    "iso3": "FRA",
+    "year": 2019,
+    "energyTwh": 2731.347,
+    "electricityTwh": 507.85,
+    "energyPerGdp": 1.033
+  },
+  {
+    "iso3": "FRA",
+    "year": 2020,
+    "energyTwh": 2444.265,
+    "electricityTwh": 482.21,
+    "energyPerGdp": 1.002
+  },
+  {
+    "iso3": "DEU",
+    "year": 2000,
+    "energyTwh": 3988.179,
+    "electricityTwh": 572.01,
+    "energyPerGdp": 1.467
+  },
+  {
+    "iso3": "DEU",
+    "year": 2001,
+    "energyTwh": 4062.799,
+    "electricityTwh": 582.6,
+    "energyPerGdp": 1.454
+  },
+  {
+    "iso3": "DEU",
+    "year": 2002,
+    "energyTwh": 4011.723,
+    "electricityTwh": 593.76,
+    "energyPerGdp": 1.421
+  },
+  {
+    "iso3": "DEU",
+    "year": 2003,
+    "energyTwh": 4010.471,
+    "electricityTwh": 598.76,
+    "energyPerGdp": 1.416
+  },
+  {
+    "iso3": "DEU",
+    "year": 2004,
+    "energyTwh": 4009.893,
+    "electricityTwh": 606.98,
+    "energyPerGdp": 1.385
+  },
+  {
+    "iso3": "DEU",
+    "year": 2005,
+    "energyTwh": 3962.635,
+    "electricityTwh": 608.77,
+    "energyPerGdp": 1.345
+  },
+  {
+    "iso3": "DEU",
+    "year": 2006,
+    "energyTwh": 4062.387,
+    "electricityTwh": 613.22,
+    "energyPerGdp": 1.316
+  },
+  {
+    "iso3": "DEU",
+    "year": 2007,
+    "energyTwh": 3893.423,
+    "electricityTwh": 614.54,
+    "energyPerGdp": 1.209
+  },
+  {
+    "iso3": "DEU",
+    "year": 2008,
+    "energyTwh": 3934.666,
+    "electricityTwh": 612.19,
+    "energyPerGdp": 1.196
+  },
+  {
+    "iso3": "DEU",
+    "year": 2009,
+    "energyTwh": 3692.178,
+    "electricityTwh": 575.69,
+    "energyPerGdp": 1.177
+  },
+  {
+    "iso3": "DEU",
+    "year": 2010,
+    "energyTwh": 3847.151,
+    "electricityTwh": 609.26,
+    "energyPerGdp": 1.165
+  },
+  {
+    "iso3": "DEU",
+    "year": 2011,
+    "energyTwh": 3710.585,
+    "electricityTwh": 601.23,
+    "energyPerGdp": 1.07
+  },
+  {
+    "iso3": "DEU",
+    "year": 2012,
+    "energyTwh": 3761.916,
+    "electricityTwh": 599.27,
+    "energyPerGdp": 1.08
+  },
+  {
+    "iso3": "DEU",
+    "year": 2013,
+    "energyTwh": 3868.517,
+    "electricityTwh": 597.5,
+    "energyPerGdp": 1.106
+  },
+  {
+    "iso3": "DEU",
+    "year": 2014,
+    "energyTwh": 3710.465,
+    "electricityTwh": 584.87,
+    "energyPerGdp": 1.038
+  },
+  {
+    "iso3": "DEU",
+    "year": 2015,
+    "energyTwh": 3780.86,
+    "electricityTwh": 590.89,
+    "energyPerGdp": 1.042
+  },
+  {
+    "iso3": "DEU",
+    "year": 2016,
+    "energyTwh": 3841.451,
+    "electricityTwh": 591,
+    "energyPerGdp": 1.036
+  },
+  {
+    "iso3": "DEU",
+    "year": 2017,
+    "energyTwh": 3949.556,
+    "electricityTwh": 592,
+    "energyPerGdp": 1.037
+  },
+  {
+    "iso3": "DEU",
+    "year": 2018,
+    "energyTwh": 3845.414,
+    "electricityTwh": 583.54,
+    "energyPerGdp": 1
+  },
+  {
+    "iso3": "DEU",
+    "year": 2019,
+    "energyTwh": 3753.704,
+    "electricityTwh": 567.42,
+    "energyPerGdp": 0.966
+  },
+  {
+    "iso3": "DEU",
+    "year": 2020,
+    "energyTwh": 3498.915,
+    "electricityTwh": 547.72,
+    "energyPerGdp": 0.935
+  },
+  {
+    "iso3": "HKG",
+    "year": 2000,
+    "energyTwh": 197.475,
+    "electricityTwh": 40.28,
+    "energyPerGdp": 0.903
+  },
+  {
+    "iso3": "HKG",
+    "year": 2001,
+    "energyTwh": 249.42,
+    "electricityTwh": 41.13,
+    "energyPerGdp": 1.138
+  },
+  {
+    "iso3": "HKG",
+    "year": 2002,
+    "energyTwh": 243.433,
+    "electricityTwh": 42.24,
+    "energyPerGdp": 1.096
+  },
+  {
+    "iso3": "HKG",
+    "year": 2003,
+    "energyTwh": 251.405,
+    "electricityTwh": 42.82,
+    "energyPerGdp": 1.115
+  },
+  {
+    "iso3": "HKG",
+    "year": 2004,
+    "energyTwh": 281.527,
+    "electricityTwh": 43.8,
+    "energyPerGdp": 1.154
+  },
+  {
+    "iso3": "HKG",
+    "year": 2005,
+    "energyTwh": 270.09,
+    "electricityTwh": 44.88,
+    "energyPerGdp": 1.041
+  },
+  {
+    "iso3": "HKG",
+    "year": 2006,
+    "energyTwh": 285.752,
+    "electricityTwh": 44.91,
+    "energyPerGdp": 1.04
+  },
+  {
+    "iso3": "HKG",
+    "year": 2007,
+    "energyTwh": 304.014,
+    "electricityTwh": 45.8,
+    "energyPerGdp": 1.044
+  },
+  {
+    "iso3": "HKG",
+    "year": 2008,
+    "energyTwh": 282.853,
+    "electricityTwh": 45.68,
+    "energyPerGdp": 0.956
+  },
+  {
+    "iso3": "HKG",
+    "year": 2009,
+    "energyTwh": 308.858,
+    "electricityTwh": 46.48,
+    "energyPerGdp": 1.081
+  },
+  {
+    "iso3": "HKG",
+    "year": 2010,
+    "energyTwh": 321.176,
+    "electricityTwh": 46.67,
+    "energyPerGdp": 1.062
+  },
+  {
+    "iso3": "HKG",
+    "year": 2011,
+    "energyTwh": 329.331,
+    "electricityTwh": 47.35,
+    "energyPerGdp": 1.049
+  },
+  {
+    "iso3": "HKG",
+    "year": 2012,
+    "energyTwh": 316.489,
+    "electricityTwh": 48.5,
+    "energyPerGdp": 0.991
+  },
+  {
+    "iso3": "HKG",
+    "year": 2013,
+    "energyTwh": 325.028,
+    "electricityTwh": 48.07,
+    "energyPerGdp": 0.987
+  },
+  {
+    "iso3": "HKG",
+    "year": 2014,
+    "energyTwh": 317.208,
+    "electricityTwh": 48.8,
+    "energyPerGdp": 0.937
+  },
+  {
+    "iso3": "HKG",
+    "year": 2015,
+    "energyTwh": 326.451,
+    "electricityTwh": 48.42,
+    "energyPerGdp": 0.942
+  },
+  {
+    "iso3": "HKG",
+    "year": 2016,
+    "energyTwh": 335.053,
+    "electricityTwh": 48.54,
+    "energyPerGdp": 0.946
+  },
+  {
+    "iso3": "HKG",
+    "year": 2017,
+    "energyTwh": 359.341,
+    "electricityTwh": 48.17,
+    "energyPerGdp": 0.978
+  },
+  {
+    "iso3": "HKG",
+    "year": 2018,
+    "energyTwh": 363.573,
+    "electricityTwh": 48.61,
+    "energyPerGdp": 0.962
+  },
+  {
+    "iso3": "HKG",
+    "year": 2019,
+    "energyTwh": 344.545,
+    "electricityTwh": 49.32,
+    "energyPerGdp": 0.927
+  },
+  {
+    "iso3": "HKG",
+    "year": 2020,
+    "energyTwh": 257.947,
+    "electricityTwh": 47.05,
+    "energyPerGdp": 0.743
+  },
+  {
+    "iso3": "IND",
+    "year": 2000,
+    "energyTwh": 3725.401,
+    "electricityTwh": 572.69,
+    "energyPerGdp": 1.328
+  },
+  {
+    "iso3": "IND",
+    "year": 2001,
+    "energyTwh": 3740.874,
+    "electricityTwh": 587.38,
+    "energyPerGdp": 1.272
+  },
+  {
+    "iso3": "IND",
+    "year": 2002,
+    "energyTwh": 3870.809,
+    "electricityTwh": 610.99,
+    "energyPerGdp": 1.28
+  },
+  {
+    "iso3": "IND",
+    "year": 2003,
+    "energyTwh": 4008.71,
+    "electricityTwh": 639.82,
+    "energyPerGdp": 1.233
+  },
+  {
+    "iso3": "IND",
+    "year": 2004,
+    "energyTwh": 4352.651,
+    "electricityTwh": 700.02,
+    "energyPerGdp": 1.245
+  },
+  {
+    "iso3": "IND",
+    "year": 2005,
+    "energyTwh": 4608.417,
+    "electricityTwh": 706.07,
+    "energyPerGdp": 1.228
+  },
+  {
+    "iso3": "IND",
+    "year": 2006,
+    "energyTwh": 4854.867,
+    "electricityTwh": 747.17,
+    "energyPerGdp": 1.193
+  },
+  {
+    "iso3": "IND",
+    "year": 2007,
+    "energyTwh": 5268.96,
+    "electricityTwh": 801.2,
+    "energyPerGdp": 1.197
+  },
+  {
+    "iso3": "IND",
+    "year": 2008,
+    "energyTwh": 5576.529,
+    "electricityTwh": 834.25,
+    "energyPerGdp": 1.199
+  },
+  {
+    "iso3": "IND",
+    "year": 2009,
+    "energyTwh": 5988.39,
+    "electricityTwh": 883.93,
+    "energyPerGdp": 1.199
+  },
+  {
+    "iso3": "IND",
+    "year": 2010,
+    "energyTwh": 6247.89,
+    "electricityTwh": 941.94,
+    "energyPerGdp": 1.165
+  },
+  {
+    "iso3": "IND",
+    "year": 2011,
+    "energyTwh": 6587.01,
+    "electricityTwh": 1037.44,
+    "energyPerGdp": 1.151
+  },
+  {
+    "iso3": "IND",
+    "year": 2012,
+    "energyTwh": 6937.768,
+    "electricityTwh": 1093.06,
+    "energyPerGdp": 1.146
+  },
+  {
+    "iso3": "IND",
+    "year": 2013,
+    "energyTwh": 7163.062,
+    "electricityTwh": 1145.18,
+    "energyPerGdp": 1.115
+  },
+  {
+    "iso3": "IND",
+    "year": 2014,
+    "energyTwh": 7652.732,
+    "electricityTwh": 1259.25,
+    "energyPerGdp": 1.113
+  },
+  {
+    "iso3": "IND",
+    "year": 2015,
+    "energyTwh": 7892.49,
+    "electricityTwh": 1310.65,
+    "energyPerGdp": 1.068
+  },
+  {
+    "iso3": "IND",
+    "year": 2016,
+    "energyTwh": 8262.856,
+    "electricityTwh": 1393.84,
+    "energyPerGdp": 1.025
+  },
+  {
+    "iso3": "IND",
+    "year": 2017,
+    "energyTwh": 8571.671,
+    "electricityTwh": 1460.8,
+    "energyPerGdp": 1.003
+  },
+  {
+    "iso3": "IND",
+    "year": 2018,
+    "energyTwh": 9063.36,
+    "electricityTwh": 1567.81,
+    "energyPerGdp": 0.988
+  },
+  {
+    "iso3": "IND",
+    "year": 2019,
+    "energyTwh": 9281.595,
+    "electricityTwh": 1597.84,
+    "energyPerGdp": 0.967
+  },
+  {
+    "iso3": "IND",
+    "year": 2020,
+    "energyTwh": 8792.22,
+    "electricityTwh": 1563.32,
+    "energyPerGdp": 0.983
+  },
+  {
+    "iso3": "IDN",
+    "year": 2000,
+    "energyTwh": 1164.199,
+    "electricityTwh": 98.04,
+    "energyPerGdp": 1.023
+  },
+  {
+    "iso3": "IDN",
+    "year": 2001,
+    "energyTwh": 1246.685,
+    "electricityTwh": 106.16,
+    "energyPerGdp": 1.052
+  },
+  {
+    "iso3": "IDN",
+    "year": 2002,
+    "energyTwh": 1281.019,
+    "electricityTwh": 113.04,
+    "energyPerGdp": 1.03
+  },
+  {
+    "iso3": "IDN",
+    "year": 2003,
+    "energyTwh": 1391.678,
+    "electricityTwh": 117.39,
+    "energyPerGdp": 1.063
+  },
+  {
+    "iso3": "IDN",
+    "year": 2004,
+    "energyTwh": 1376.724,
+    "electricityTwh": 124.78,
+    "energyPerGdp": 0.992
+  },
+  {
+    "iso3": "IDN",
+    "year": 2005,
+    "energyTwh": 1416.892,
+    "electricityTwh": 132.89,
+    "energyPerGdp": 0.961
+  },
+  {
+    "iso3": "IDN",
+    "year": 2006,
+    "energyTwh": 1441.128,
+    "electricityTwh": 138,
+    "energyPerGdp": 0.921
+  },
+  {
+    "iso3": "IDN",
+    "year": 2007,
+    "energyTwh": 1546.681,
+    "electricityTwh": 148.4,
+    "energyPerGdp": 0.924
+  },
+  {
+    "iso3": "IDN",
+    "year": 2008,
+    "energyTwh": 1564.584,
+    "electricityTwh": 155.9,
+    "energyPerGdp": 0.865
+  },
+  {
+    "iso3": "IDN",
+    "year": 2009,
+    "energyTwh": 1607.271,
+    "electricityTwh": 162.87,
+    "energyPerGdp": 0.843
+  },
+  {
+    "iso3": "IDN",
+    "year": 2010,
+    "energyTwh": 1739.49,
+    "electricityTwh": 177.56,
+    "energyPerGdp": 0.853
+  },
+  {
+    "iso3": "IDN",
+    "year": 2011,
+    "energyTwh": 1837.594,
+    "electricityTwh": 191.88,
+    "energyPerGdp": 0.844
+  },
+  {
+    "iso3": "IDN",
+    "year": 2012,
+    "energyTwh": 1937.146,
+    "electricityTwh": 208.96,
+    "energyPerGdp": 0.839
+  },
+  {
+    "iso3": "IDN",
+    "year": 2013,
+    "energyTwh": 1824.511,
+    "electricityTwh": 225.18,
+    "energyPerGdp": 0.748
+  },
+  {
+    "iso3": "IDN",
+    "year": 2014,
+    "energyTwh": 1856.634,
+    "electricityTwh": 237.55,
+    "energyPerGdp": 0.725
+  },
+  {
+    "iso3": "IDN",
+    "year": 2015,
+    "energyTwh": 1896.461,
+    "electricityTwh": 243.29,
+    "energyPerGdp": 0.706
+  },
+  {
+    "iso3": "IDN",
+    "year": 2016,
+    "energyTwh": 1884.228,
+    "electricityTwh": 258.24,
+    "energyPerGdp": 0.668
+  },
+  {
+    "iso3": "IDN",
+    "year": 2017,
+    "energyTwh": 2023.711,
+    "electricityTwh": 266.95,
+    "energyPerGdp": 0.683
+  },
+  {
+    "iso3": "IDN",
+    "year": 2018,
+    "energyTwh": 2131.562,
+    "electricityTwh": 285.29,
+    "energyPerGdp": 0.684
+  },
+  {
+    "iso3": "IDN",
+    "year": 2019,
+    "energyTwh": 2253.939,
+    "electricityTwh": 297.12,
+    "energyPerGdp": 0.689
+  },
+  {
+    "iso3": "IDN",
+    "year": 2020,
+    "energyTwh": 2116.31,
+    "electricityTwh": 293.37,
+    "energyPerGdp": 0.66
+  },
+  {
+    "iso3": "IRL",
+    "year": 2000,
+    "energyTwh": 173.349,
+    "electricityTwh": 23.73,
+    "energyPerGdp": 1.173
+  },
+  {
+    "iso3": "IRL",
+    "year": 2001,
+    "energyTwh": 183.168,
+    "electricityTwh": 24.34,
+    "energyPerGdp": 1.156
+  },
+  {
+    "iso3": "IRL",
+    "year": 2002,
+    "energyTwh": 181.354,
+    "electricityTwh": 25.3,
+    "energyPerGdp": 1.072
+  },
+  {
+    "iso3": "IRL",
+    "year": 2003,
+    "energyTwh": 176.855,
+    "electricityTwh": 26,
+    "energyPerGdp": 0.997
+  },
+  {
+    "iso3": "IRL",
+    "year": 2004,
+    "energyTwh": 180.362,
+    "electricityTwh": 26.77,
+    "energyPerGdp": 0.942
+  },
+  {
+    "iso3": "IRL",
+    "year": 2005,
+    "energyTwh": 188.174,
+    "electricityTwh": 27.64,
+    "energyPerGdp": 0.918
+  },
+  {
+    "iso3": "IRL",
+    "year": 2006,
+    "energyTwh": 194.294,
+    "electricityTwh": 28.88,
+    "energyPerGdp": 0.887
+  },
+  {
+    "iso3": "IRL",
+    "year": 2007,
+    "energyTwh": 197.324,
+    "electricityTwh": 29.69,
+    "energyPerGdp": 0.857
+  },
+  {
+    "iso3": "IRL",
+    "year": 2008,
+    "energyTwh": 196.379,
+    "electricityTwh": 30.38,
+    "energyPerGdp": 0.88
+  },
+  {
+    "iso3": "IRL",
+    "year": 2009,
+    "energyTwh": 176.612,
+    "electricityTwh": 28.74,
+    "energyPerGdp": 0.821
+  },
+  {
+    "iso3": "IRL",
+    "year": 2010,
+    "energyTwh": 178.3,
+    "electricityTwh": 28.63,
+    "energyPerGdp": 0.804
+  },
+  {
+    "iso3": "IRL",
+    "year": 2011,
+    "energyTwh": 170.262,
+    "electricityTwh": 27.69,
+    "energyPerGdp": 0.759
+  },
+  {
+    "iso3": "IRL",
+    "year": 2012,
+    "energyTwh": 167.469,
+    "electricityTwh": 27.57,
+    "energyPerGdp": 0.769
+  },
+  {
+    "iso3": "IRL",
+    "year": 2013,
+    "energyTwh": 164.997,
+    "electricityTwh": 27.86,
+    "energyPerGdp": 0.741
+  },
+  {
+    "iso3": "IRL",
+    "year": 2014,
+    "energyTwh": 164.553,
+    "electricityTwh": 28.01,
+    "energyPerGdp": 0.697
+  },
+  {
+    "iso3": "IRL",
+    "year": 2015,
+    "energyTwh": 173.913,
+    "electricityTwh": 28.83,
+    "energyPerGdp": 0.696
+  },
+  {
+    "iso3": "IRL",
+    "year": 2016,
+    "energyTwh": 181.909,
+    "electricityTwh": 29.59,
+    "energyPerGdp": 0.713
+  },
+  {
+    "iso3": "IRL",
+    "year": 2017,
+    "energyTwh": 182.73,
+    "electricityTwh": 30.11,
+    "energyPerGdp": 0.686
+  },
+  {
+    "iso3": "IRL",
+    "year": 2018,
+    "energyTwh": 186.853,
+    "electricityTwh": 31.01,
+    "energyPerGdp": 0.661
+  },
+  {
+    "iso3": "IRL",
+    "year": 2019,
+    "energyTwh": 187.796,
+    "electricityTwh": 31.51,
+    "energyPerGdp": 0.638
+  },
+  {
+    "iso3": "IRL",
+    "year": 2020,
+    "energyTwh": 176.583,
+    "electricityTwh": 32.01,
+    "energyPerGdp": 0.643
+  },
+  {
+    "iso3": "ISR",
+    "year": 2000,
+    "energyTwh": 227.371,
+    "electricityTwh": 41.2,
+    "energyPerGdp": 1.433
+  },
+  {
+    "iso3": "ISR",
+    "year": 2001,
+    "energyTwh": 227.212,
+    "electricityTwh": 42.55,
+    "energyPerGdp": 1.433
+  },
+  {
+    "iso3": "ISR",
+    "year": 2002,
+    "energyTwh": 231.783,
+    "electricityTwh": 44.11,
+    "energyPerGdp": 1.467
+  },
+  {
+    "iso3": "ISR",
+    "year": 2003,
+    "energyTwh": 238.836,
+    "electricityTwh": 45.57,
+    "energyPerGdp": 1.501
+  },
+  {
+    "iso3": "ISR",
+    "year": 2004,
+    "energyTwh": 243.489,
+    "electricityTwh": 45.82,
+    "energyPerGdp": 1.463
+  },
+  {
+    "iso3": "ISR",
+    "year": 2005,
+    "energyTwh": 244.649,
+    "electricityTwh": 46.94,
+    "energyPerGdp": 1.417
+  },
+  {
+    "iso3": "ISR",
+    "year": 2006,
+    "energyTwh": 245.96,
+    "electricityTwh": 48.72,
+    "energyPerGdp": 1.352
+  },
+  {
+    "iso3": "ISR",
+    "year": 2007,
+    "energyTwh": 255.085,
+    "electricityTwh": 51.71,
+    "energyPerGdp": 1.324
+  },
+  {
+    "iso3": "ISR",
+    "year": 2008,
+    "energyTwh": 262.427,
+    "electricityTwh": 53.12,
+    "energyPerGdp": 1.327
+  },
+  {
+    "iso3": "ISR",
+    "year": 2009,
+    "energyTwh": 254.956,
+    "electricityTwh": 50.95,
+    "energyPerGdp": 1.276
+  },
+  {
+    "iso3": "ISR",
+    "year": 2010,
+    "energyTwh": 265.059,
+    "electricityTwh": 54.58,
+    "energyPerGdp": 1.26
+  },
+  {
+    "iso3": "ISR",
+    "year": 2011,
+    "energyTwh": 270.062,
+    "electricityTwh": 55.38,
+    "energyPerGdp": 1.226
+  },
+  {
+    "iso3": "ISR",
+    "year": 2012,
+    "energyTwh": 282.727,
+    "electricityTwh": 58.58,
+    "energyPerGdp": 1.252
+  },
+  {
+    "iso3": "ISR",
+    "year": 2013,
+    "energyTwh": 267.183,
+    "electricityTwh": 56.64,
+    "energyPerGdp": 1.133
+  },
+  {
+    "iso3": "ISR",
+    "year": 2014,
+    "energyTwh": 260.622,
+    "electricityTwh": 56.02,
+    "energyPerGdp": 1.063
+  },
+  {
+    "iso3": "ISR",
+    "year": 2015,
+    "energyTwh": 275.029,
+    "electricityTwh": 59.03,
+    "energyPerGdp": 1.095
+  },
+  {
+    "iso3": "ISR",
+    "year": 2016,
+    "energyTwh": 280.57,
+    "electricityTwh": 61.46,
+    "energyPerGdp": 1.068
+  },
+  {
+    "iso3": "ISR",
+    "year": 2017,
+    "energyTwh": 285.686,
+    "electricityTwh": 61.79,
+    "energyPerGdp": 1.043
+  },
+  {
+    "iso3": "ISR",
+    "year": 2018,
+    "energyTwh": 292.212,
+    "electricityTwh": 63.16,
+    "energyPerGdp": 1.025
+  },
+  {
+    "iso3": "ISR",
+    "year": 2019,
+    "energyTwh": 301.506,
+    "electricityTwh": 66.4,
+    "energyPerGdp": 1.016
+  },
+  {
+    "iso3": "ISR",
+    "year": 2020,
+    "energyTwh": 285.135,
+    "electricityTwh": 66.5,
+    "energyPerGdp": 0.979
+  },
+  {
+    "iso3": "ITA",
+    "year": 2000,
+    "energyTwh": 2100.08,
+    "electricityTwh": 314.29,
+    "energyPerGdp": 1.127
+  },
+  {
+    "iso3": "ITA",
+    "year": 2001,
+    "energyTwh": 2096.657,
+    "electricityTwh": 320.28,
+    "energyPerGdp": 1.098
+  },
+  {
+    "iso3": "ITA",
+    "year": 2002,
+    "energyTwh": 2101.486,
+    "electricityTwh": 328.13,
+    "energyPerGdp": 1.089
+  },
+  {
+    "iso3": "ITA",
+    "year": 2003,
+    "energyTwh": 2170.052,
+    "electricityTwh": 337.24,
+    "energyPerGdp": 1.114
+  },
+  {
+    "iso3": "ITA",
+    "year": 2004,
+    "energyTwh": 2224.656,
+    "electricityTwh": 339.34,
+    "energyPerGdp": 1.116
+  },
+  {
+    "iso3": "ITA",
+    "year": 2005,
+    "energyTwh": 2222.93,
+    "electricityTwh": 343.78,
+    "energyPerGdp": 1.095
+  },
+  {
+    "iso3": "ITA",
+    "year": 2006,
+    "energyTwh": 2221.864,
+    "electricityTwh": 350.6,
+    "energyPerGdp": 1.065
+  },
+  {
+    "iso3": "ITA",
+    "year": 2007,
+    "energyTwh": 2175.28,
+    "electricityTwh": 352.45,
+    "energyPerGdp": 1.019
+  },
+  {
+    "iso3": "ITA",
+    "year": 2008,
+    "energyTwh": 2150.094,
+    "electricityTwh": 351.6,
+    "energyPerGdp": 1.01
+  },
+  {
+    "iso3": "ITA",
+    "year": 2009,
+    "energyTwh": 1994.81,
+    "electricityTwh": 331.32,
+    "energyPerGdp": 0.983
+  },
+  {
+    "iso3": "ITA",
+    "year": 2010,
+    "energyTwh": 2062.27,
+    "electricityTwh": 340.79,
+    "energyPerGdp": 0.991
+  },
+  {
+    "iso3": "ITA",
+    "year": 2011,
+    "energyTwh": 2020.391,
+    "electricityTwh": 344.1,
+    "energyPerGdp": 0.957
+  },
+  {
+    "iso3": "ITA",
+    "year": 2012,
+    "energyTwh": 1959.975,
+    "electricityTwh": 338.35,
+    "energyPerGdp": 0.957
+  },
+  {
+    "iso3": "ITA",
+    "year": 2013,
+    "energyTwh": 1863.063,
+    "electricityTwh": 328.16,
+    "energyPerGdp": 0.927
+  },
+  {
+    "iso3": "ITA",
+    "year": 2014,
+    "energyTwh": 1816.316,
+    "electricityTwh": 320.25,
+    "energyPerGdp": 0.904
+  },
+  {
+    "iso3": "ITA",
+    "year": 2015,
+    "energyTwh": 1838.465,
+    "electricityTwh": 326.08,
+    "energyPerGdp": 0.908
+  },
+  {
+    "iso3": "ITA",
+    "year": 2016,
+    "energyTwh": 1834.538,
+    "electricityTwh": 322.98,
+    "energyPerGdp": 0.894
+  },
+  {
+    "iso3": "ITA",
+    "year": 2017,
+    "energyTwh": 1847.626,
+    "electricityTwh": 329.85,
+    "energyPerGdp": 0.886
+  },
+  {
+    "iso3": "ITA",
+    "year": 2018,
+    "energyTwh": 1859.782,
+    "electricityTwh": 329.96,
+    "energyPerGdp": 0.883
+  },
+  {
+    "iso3": "ITA",
+    "year": 2019,
+    "energyTwh": 1839.953,
+    "electricityTwh": 328.13,
+    "energyPerGdp": 0.87
+  },
+  {
+    "iso3": "ITA",
+    "year": 2020,
+    "energyTwh": 1663.423,
+    "electricityTwh": 309.01,
+    "energyPerGdp": 0.864
+  },
+  {
+    "iso3": "JPN",
+    "year": 2000,
+    "energyTwh": 6253.324,
+    "electricityTwh": 1099.67,
+    "energyPerGdp": 1.485
+  },
+  {
+    "iso3": "JPN",
+    "year": 2001,
+    "energyTwh": 6185.704,
+    "electricityTwh": 1083.14,
+    "energyPerGdp": 1.464
+  },
+  {
+    "iso3": "JPN",
+    "year": 2002,
+    "energyTwh": 6165.896,
+    "electricityTwh": 1103.07,
+    "energyPerGdp": 1.459
+  },
+  {
+    "iso3": "JPN",
+    "year": 2003,
+    "energyTwh": 6162.913,
+    "electricityTwh": 1092.59,
+    "energyPerGdp": 1.437
+  },
+  {
+    "iso3": "JPN",
+    "year": 2004,
+    "energyTwh": 6247.106,
+    "electricityTwh": 1121.19,
+    "energyPerGdp": 1.426
+  },
+  {
+    "iso3": "JPN",
+    "year": 2005,
+    "energyTwh": 6353.936,
+    "electricityTwh": 1153.07,
+    "energyPerGdp": 1.428
+  },
+  {
+    "iso3": "JPN",
+    "year": 2006,
+    "energyTwh": 6336.102,
+    "electricityTwh": 1164.35,
+    "energyPerGdp": 1.404
+  },
+  {
+    "iso3": "JPN",
+    "year": 2007,
+    "energyTwh": 6275.421,
+    "electricityTwh": 1180.11,
+    "energyPerGdp": 1.367
+  },
+  {
+    "iso3": "JPN",
+    "year": 2008,
+    "energyTwh": 6158.084,
+    "electricityTwh": 1183.7,
+    "energyPerGdp": 1.356
+  },
+  {
+    "iso3": "JPN",
+    "year": 2009,
+    "energyTwh": 5622.332,
+    "electricityTwh": 1114.02,
+    "energyPerGdp": 1.308
+  },
+  {
+    "iso3": "JPN",
+    "year": 2010,
+    "energyTwh": 5983.169,
+    "electricityTwh": 1156.04,
+    "energyPerGdp": 1.335
+  },
+  {
+    "iso3": "JPN",
+    "year": 2011,
+    "energyTwh": 5669.594,
+    "electricityTwh": 1104.2,
+    "energyPerGdp": 1.269
+  },
+  {
+    "iso3": "JPN",
+    "year": 2012,
+    "energyTwh": 5615.285,
+    "electricityTwh": 1106.88,
+    "energyPerGdp": 1.24
+  },
+  {
+    "iso3": "JPN",
+    "year": 2013,
+    "energyTwh": 5576.221,
+    "electricityTwh": 1087.76,
+    "energyPerGdp": 1.207
+  },
+  {
+    "iso3": "JPN",
+    "year": 2014,
+    "energyTwh": 5431.795,
+    "electricityTwh": 1062.72,
+    "energyPerGdp": 1.172
+  },
+  {
+    "iso3": "JPN",
+    "year": 2015,
+    "energyTwh": 5363.261,
+    "electricityTwh": 1030.12,
+    "energyPerGdp": 1.139
+  },
+  {
+    "iso3": "JPN",
+    "year": 2016,
+    "energyTwh": 5295.819,
+    "electricityTwh": 1063.7,
+    "energyPerGdp": 1.117
+  },
+  {
+    "iso3": "JPN",
+    "year": 2017,
+    "energyTwh": 5354.196,
+    "electricityTwh": 1076.86,
+    "energyPerGdp": 1.11
+  },
+  {
+    "iso3": "JPN",
+    "year": 2018,
+    "energyTwh": 5317.67,
+    "electricityTwh": 1082.93,
+    "energyPerGdp": 1.096
+  },
+  {
+    "iso3": "JPN",
+    "year": 2019,
+    "energyTwh": 5205.6,
+    "electricityTwh": 1047.4,
+    "energyPerGdp": 1.077
+  },
+  {
+    "iso3": "JPN",
+    "year": 2020,
+    "energyTwh": 4825.24,
+    "electricityTwh": 1011.03,
+    "energyPerGdp": 1.043
+  },
+  {
+    "iso3": "MYS",
+    "year": 2000,
+    "energyTwh": 612.311,
+    "electricityTwh": 69.88,
+    "energyPerGdp": 2.002
+  },
+  {
+    "iso3": "MYS",
+    "year": 2001,
+    "energyTwh": 626.892,
+    "electricityTwh": 75.69,
+    "energyPerGdp": 2.023
+  },
+  {
+    "iso3": "MYS",
+    "year": 2002,
+    "energyTwh": 660.287,
+    "electricityTwh": 80.84,
+    "energyPerGdp": 2.003
+  },
+  {
+    "iso3": "MYS",
+    "year": 2003,
+    "energyTwh": 715.327,
+    "electricityTwh": 83.11,
+    "energyPerGdp": 2.038
+  },
+  {
+    "iso3": "MYS",
+    "year": 2004,
+    "energyTwh": 772.928,
+    "electricityTwh": 95.54,
+    "energyPerGdp": 2.05
+  },
+  {
+    "iso3": "MYS",
+    "year": 2005,
+    "energyTwh": 836.425,
+    "electricityTwh": 96.52,
+    "energyPerGdp": 2.092
+  },
+  {
+    "iso3": "MYS",
+    "year": 2006,
+    "energyTwh": 845.202,
+    "electricityTwh": 101.67,
+    "energyPerGdp": 1.981
+  },
+  {
+    "iso3": "MYS",
+    "year": 2007,
+    "energyTwh": 901.45,
+    "electricityTwh": 106.29,
+    "energyPerGdp": 1.968
+  },
+  {
+    "iso3": "MYS",
+    "year": 2008,
+    "energyTwh": 934.613,
+    "electricityTwh": 113.35,
+    "energyPerGdp": 1.926
+  },
+  {
+    "iso3": "MYS",
+    "year": 2009,
+    "energyTwh": 905.238,
+    "electricityTwh": 116.02,
+    "energyPerGdp": 1.874
+  },
+  {
+    "iso3": "MYS",
+    "year": 2010,
+    "energyTwh": 935.187,
+    "electricityTwh": 124.89,
+    "energyPerGdp": 1.781
+  },
+  {
+    "iso3": "MYS",
+    "year": 2011,
+    "energyTwh": 951.171,
+    "electricityTwh": 127.43,
+    "energyPerGdp": 1.706
+  },
+  {
+    "iso3": "MYS",
+    "year": 2012,
+    "energyTwh": 1040.679,
+    "electricityTwh": 134.17,
+    "energyPerGdp": 1.77
+  },
+  {
+    "iso3": "MYS",
+    "year": 2013,
+    "energyTwh": 1089.044,
+    "electricityTwh": 141.16,
+    "energyPerGdp": 1.769
+  },
+  {
+    "iso3": "MYS",
+    "year": 2014,
+    "energyTwh": 1097.616,
+    "electricityTwh": 147.48,
+    "energyPerGdp": 1.682
+  },
+  {
+    "iso3": "MYS",
+    "year": 2015,
+    "energyTwh": 1114.575,
+    "electricityTwh": 150.12,
+    "energyPerGdp": 1.627
+  },
+  {
+    "iso3": "MYS",
+    "year": 2016,
+    "energyTwh": 1172.303,
+    "electricityTwh": 155.99,
+    "energyPerGdp": 1.638
+  },
+  {
+    "iso3": "MYS",
+    "year": 2017,
+    "energyTwh": 1188.491,
+    "electricityTwh": 159.52,
+    "energyPerGdp": 1.569
+  },
+  {
+    "iso3": "MYS",
+    "year": 2018,
+    "energyTwh": 1210.13,
+    "electricityTwh": 169.09,
+    "energyPerGdp": 1.524
+  },
+  {
+    "iso3": "MYS",
+    "year": 2019,
+    "energyTwh": 1241.298,
+    "electricityTwh": 176.84,
+    "energyPerGdp": 1.497
+  },
+  {
+    "iso3": "MYS",
+    "year": 2020,
+    "energyTwh": 1196.895,
+    "electricityTwh": 172.46,
+    "energyPerGdp": 1.528
+  },
+  {
+    "iso3": "MEX",
+    "year": 2000,
+    "energyTwh": 1696.177,
+    "electricityTwh": 204.49,
+    "energyPerGdp": 1.367
+  },
+  {
+    "iso3": "MEX",
+    "year": 2001,
+    "energyTwh": 1680.273,
+    "electricityTwh": 210.28,
+    "energyPerGdp": 1.343
+  },
+  {
+    "iso3": "MEX",
+    "year": 2002,
+    "energyTwh": 1721.102,
+    "electricityTwh": 215.93,
+    "energyPerGdp": 1.349
+  },
+  {
+    "iso3": "MEX",
+    "year": 2003,
+    "energyTwh": 1741.966,
+    "electricityTwh": 224.03,
+    "energyPerGdp": 1.333
+  },
+  {
+    "iso3": "MEX",
+    "year": 2004,
+    "energyTwh": 1843.897,
+    "electricityTwh": 234.12,
+    "energyPerGdp": 1.343
+  },
+  {
+    "iso3": "MEX",
+    "year": 2005,
+    "energyTwh": 2020.163,
+    "electricityTwh": 246.3,
+    "energyPerGdp": 1.416
+  },
+  {
+    "iso3": "MEX",
+    "year": 2006,
+    "energyTwh": 2049.435,
+    "electricityTwh": 255.47,
+    "energyPerGdp": 1.357
+  },
+  {
+    "iso3": "MEX",
+    "year": 2007,
+    "energyTwh": 2068.578,
+    "electricityTwh": 262.09,
+    "energyPerGdp": 1.315
+  },
+  {
+    "iso3": "MEX",
+    "year": 2008,
+    "energyTwh": 2153.625,
+    "electricityTwh": 268.19,
+    "energyPerGdp": 1.34
+  },
+  {
+    "iso3": "MEX",
+    "year": 2009,
+    "energyTwh": 2117.244,
+    "electricityTwh": 266.86,
+    "energyPerGdp": 1.371
+  },
+  {
+    "iso3": "MEX",
+    "year": 2010,
+    "energyTwh": 2125.454,
+    "electricityTwh": 274.62,
+    "energyPerGdp": 1.297
+  },
+  {
+    "iso3": "MEX",
+    "year": 2011,
+    "energyTwh": 2221.887,
+    "electricityTwh": 291.45,
+    "energyPerGdp": 1.295
+  },
+  {
+    "iso3": "MEX",
+    "year": 2012,
+    "energyTwh": 2241.891,
+    "electricityTwh": 297.45,
+    "energyPerGdp": 1.263
+  },
+  {
+    "iso3": "MEX",
+    "year": 2013,
+    "energyTwh": 2242.857,
+    "electricityTwh": 297.09,
+    "energyPerGdp": 1.244
+  },
+  {
+    "iso3": "MEX",
+    "year": 2014,
+    "energyTwh": 2230.574,
+    "electricityTwh": 302.8,
+    "energyPerGdp": 1.203
+  },
+  {
+    "iso3": "MEX",
+    "year": 2015,
+    "energyTwh": 2205.421,
+    "electricityTwh": 309.69,
+    "energyPerGdp": 1.151
+  },
+  {
+    "iso3": "MEX",
+    "year": 2016,
+    "energyTwh": 2276.179,
+    "electricityTwh": 320.61,
+    "energyPerGdp": 1.16
+  },
+  {
+    "iso3": "MEX",
+    "year": 2017,
+    "energyTwh": 2329.706,
+    "electricityTwh": 329.44,
+    "energyPerGdp": 1.16
+  },
+  {
+    "iso3": "MEX",
+    "year": 2018,
+    "energyTwh": 2284.338,
+    "electricityTwh": 350.54,
+    "energyPerGdp": 1.113
+  },
+  {
+    "iso3": "MEX",
+    "year": 2019,
+    "energyTwh": 2260.167,
+    "electricityTwh": 345.39,
+    "energyPerGdp": 1.104
+  },
+  {
+    "iso3": "MEX",
+    "year": 2020,
+    "energyTwh": 2070.562,
+    "electricityTwh": 329.74,
+    "energyPerGdp": 1.101
+  },
+  {
+    "iso3": "NLD",
+    "year": 2000,
+    "energyTwh": 1006.819,
+    "electricityTwh": 106.97,
+    "energyPerGdp": 1.667
+  },
+  {
+    "iso3": "NLD",
+    "year": 2001,
+    "energyTwh": 1045.557,
+    "electricityTwh": 109.42,
+    "energyPerGdp": 1.686
+  },
+  {
+    "iso3": "NLD",
+    "year": 2002,
+    "energyTwh": 1046.061,
+    "electricityTwh": 111.02,
+    "energyPerGdp": 1.675
+  },
+  {
+    "iso3": "NLD",
+    "year": 2003,
+    "energyTwh": 1053.076,
+    "electricityTwh": 112.46,
+    "energyPerGdp": 1.672
+  },
+  {
+    "iso3": "NLD",
+    "year": 2004,
+    "energyTwh": 1088.744,
+    "electricityTwh": 116.04,
+    "energyPerGdp": 1.684
+  },
+  {
+    "iso3": "NLD",
+    "year": 2005,
+    "energyTwh": 1112.242,
+    "electricityTwh": 116.82,
+    "energyPerGdp": 1.675
+  },
+  {
+    "iso3": "NLD",
+    "year": 2006,
+    "energyTwh": 1089.576,
+    "electricityTwh": 118.98,
+    "energyPerGdp": 1.576
+  },
+  {
+    "iso3": "NLD",
+    "year": 2007,
+    "energyTwh": 1107.524,
+    "electricityTwh": 121.29,
+    "energyPerGdp": 1.536
+  },
+  {
+    "iso3": "NLD",
+    "year": 2008,
+    "energyTwh": 1094.389,
+    "electricityTwh": 122.06,
+    "energyPerGdp": 1.484
+  },
+  {
+    "iso3": "NLD",
+    "year": 2009,
+    "energyTwh": 1079.291,
+    "electricityTwh": 117.24,
+    "energyPerGdp": 1.512
+  },
+  {
+    "iso3": "NLD",
+    "year": 2010,
+    "energyTwh": 1170.651,
+    "electricityTwh": 120.88,
+    "energyPerGdp": 1.608
+  },
+  {
+    "iso3": "NLD",
+    "year": 2011,
+    "energyTwh": 1115.092,
+    "electricityTwh": 121.73,
+    "energyPerGdp": 1.498
+  },
+  {
+    "iso3": "NLD",
+    "year": 2012,
+    "energyTwh": 1095.699,
+    "electricityTwh": 119.38,
+    "energyPerGdp": 1.487
+  },
+  {
+    "iso3": "NLD",
+    "year": 2013,
+    "energyTwh": 1062.885,
+    "electricityTwh": 118.8,
+    "energyPerGdp": 1.444
+  },
+  {
+    "iso3": "NLD",
+    "year": 2014,
+    "energyTwh": 1016.331,
+    "electricityTwh": 116.83,
+    "energyPerGdp": 1.362
+  },
+  {
+    "iso3": "NLD",
+    "year": 2015,
+    "energyTwh": 1026.468,
+    "electricityTwh": 117.74,
+    "energyPerGdp": 1.349
+  },
+  {
+    "iso3": "NLD",
+    "year": 2016,
+    "energyTwh": 1044.043,
+    "electricityTwh": 118.87,
+    "energyPerGdp": 1.342
+  },
+  {
+    "iso3": "NLD",
+    "year": 2017,
+    "energyTwh": 1052.102,
+    "electricityTwh": 119.55,
+    "energyPerGdp": 1.314
+  },
+  {
+    "iso3": "NLD",
+    "year": 2018,
+    "energyTwh": 1026.139,
+    "electricityTwh": 121.07,
+    "energyPerGdp": 1.252
+  },
+  {
+    "iso3": "NLD",
+    "year": 2019,
+    "energyTwh": 1021.537,
+    "electricityTwh": 120.91,
+    "energyPerGdp": 1.223
+  },
+  {
+    "iso3": "NLD",
+    "year": 2020,
+    "energyTwh": 989.343,
+    "electricityTwh": 119.3,
+    "energyPerGdp": 1.232
+  },
+  {
+    "iso3": "NGA",
+    "year": 2000,
+    "energyTwh": 215.365,
+    "electricityTwh": 14.72,
+    "energyPerGdp": 0.803
+  },
+  {
+    "iso3": "NGA",
+    "year": 2001,
+    "energyTwh": 244.256,
+    "electricityTwh": 15.44,
+    "energyPerGdp": 0.833
+  },
+  {
+    "iso3": "NGA",
+    "year": 2002,
+    "energyTwh": 250.952,
+    "electricityTwh": 21.52,
+    "energyPerGdp": 0.728
+  },
+  {
+    "iso3": "NGA",
+    "year": 2003,
+    "energyTwh": 267.13,
+    "electricityTwh": 20.16,
+    "energyPerGdp": 0.69
+  },
+  {
+    "iso3": "NGA",
+    "year": 2004,
+    "energyTwh": 276.614,
+    "electricityTwh": 24.27,
+    "energyPerGdp": 0.63
+  },
+  {
+    "iso3": "NGA",
+    "year": 2005,
+    "energyTwh": 304.852,
+    "electricityTwh": 23.55,
+    "energyPerGdp": 0.633
+  },
+  {
+    "iso3": "NGA",
+    "year": 2006,
+    "energyTwh": 274.024,
+    "electricityTwh": 23.12,
+    "energyPerGdp": 0.519
+  },
+  {
+    "iso3": "NGA",
+    "year": 2007,
+    "energyTwh": 251.889,
+    "electricityTwh": 22.99,
+    "energyPerGdp": 0.434
+  },
+  {
+    "iso3": "NGA",
+    "year": 2008,
+    "energyTwh": 310.307,
+    "electricityTwh": 21.12,
+    "energyPerGdp": 0.486
+  },
+  {
+    "iso3": "NGA",
+    "year": 2009,
+    "energyTwh": 196.343,
+    "electricityTwh": 19.79,
+    "energyPerGdp": 0.277
+  },
+  {
+    "iso3": "NGA",
+    "year": 2010,
+    "energyTwh": 240.845,
+    "electricityTwh": 26.13,
+    "energyPerGdp": 0.297
+  },
+  {
+    "iso3": "NGA",
+    "year": 2011,
+    "energyTwh": 346.692,
+    "electricityTwh": 27.04,
+    "energyPerGdp": 0.398
+  },
+  {
+    "iso3": "NGA",
+    "year": 2012,
+    "energyTwh": 350.17,
+    "electricityTwh": 28.74,
+    "energyPerGdp": 0.385
+  },
+  {
+    "iso3": "NGA",
+    "year": 2013,
+    "energyTwh": 453.333,
+    "electricityTwh": 28.93,
+    "energyPerGdp": 0.474
+  },
+  {
+    "iso3": "NGA",
+    "year": 2014,
+    "energyTwh": 494.192,
+    "electricityTwh": 32.28,
+    "energyPerGdp": 0.486
+  },
+  {
+    "iso3": "NGA",
+    "year": 2015,
+    "energyTwh": 468.837,
+    "electricityTwh": 33.17,
+    "energyPerGdp": 0.449
+  },
+  {
+    "iso3": "NGA",
+    "year": 2016,
+    "energyTwh": 475.244,
+    "electricityTwh": 34.6,
+    "energyPerGdp": 0.462
+  },
+  {
+    "iso3": "NGA",
+    "year": 2017,
+    "energyTwh": 460.025,
+    "electricityTwh": 29.78,
+    "energyPerGdp": 0.444
+  },
+  {
+    "iso3": "NGA",
+    "year": 2018,
+    "energyTwh": 491.568,
+    "electricityTwh": 33.71,
+    "energyPerGdp": 0.465
+  },
+  {
+    "iso3": "NGA",
+    "year": 2019,
+    "energyTwh": 514.787,
+    "electricityTwh": 34.13,
+    "energyPerGdp": 0.477
+  },
+  {
+    "iso3": "NGA",
+    "year": 2020,
+    "energyTwh": 475.403,
+    "electricityTwh": 34.99,
+    "energyPerGdp": 0.448
+  },
+  {
+    "iso3": "NOR",
+    "year": 2000,
+    "energyTwh": 583.177,
+    "electricityTwh": 123.47,
+    "energyPerGdp": 2.402
+  },
+  {
+    "iso3": "NOR",
+    "year": 2001,
+    "energyTwh": 519.16,
+    "electricityTwh": 124.89,
+    "energyPerGdp": 2.032
+  },
+  {
+    "iso3": "NOR",
+    "year": 2002,
+    "energyTwh": 543.437,
+    "electricityTwh": 120.53,
+    "energyPerGdp": 2.035
+  },
+  {
+    "iso3": "NOR",
+    "year": 2003,
+    "energyTwh": 479.93,
+    "electricityTwh": 114.54,
+    "energyPerGdp": 1.727
+  },
+  {
+    "iso3": "NOR",
+    "year": 2004,
+    "energyTwh": 486.499,
+    "electricityTwh": 121.55,
+    "energyPerGdp": 1.634
+  },
+  {
+    "iso3": "NOR",
+    "year": 2005,
+    "energyTwh": 558.437,
+    "electricityTwh": 125.21,
+    "energyPerGdp": 1.773
+  },
+  {
+    "iso3": "NOR",
+    "year": 2006,
+    "energyTwh": 511.197,
+    "electricityTwh": 122.07,
+    "energyPerGdp": 1.538
+  },
+  {
+    "iso3": "NOR",
+    "year": 2007,
+    "energyTwh": 552.72,
+    "electricityTwh": 126.08,
+    "energyPerGdp": 1.567
+  },
+  {
+    "iso3": "NOR",
+    "year": 2008,
+    "energyTwh": 559.907,
+    "electricityTwh": 127.33,
+    "energyPerGdp": 1.534
+  },
+  {
+    "iso3": "NOR",
+    "year": 2009,
+    "energyTwh": 513.943,
+    "electricityTwh": 121.99,
+    "energyPerGdp": 1.389
+  },
+  {
+    "iso3": "NOR",
+    "year": 2010,
+    "energyTwh": 497.932,
+    "electricityTwh": 130.69,
+    "energyPerGdp": 1.298
+  },
+  {
+    "iso3": "NOR",
+    "year": 2011,
+    "energyTwh": 504.038,
+    "electricityTwh": 122.85,
+    "energyPerGdp": 1.262
+  },
+  {
+    "iso3": "NOR",
+    "year": 2012,
+    "energyTwh": 560.942,
+    "electricityTwh": 128.36,
+    "energyPerGdp": 1.367
+  },
+  {
+    "iso3": "NOR",
+    "year": 2013,
+    "energyTwh": 523.236,
+    "electricityTwh": 128.13,
+    "energyPerGdp": 1.262
+  },
+  {
+    "iso3": "NOR",
+    "year": 2014,
+    "energyTwh": 541.939,
+    "electricityTwh": 125.3,
+    "energyPerGdp": 1.281
+  },
+  {
+    "iso3": "NOR",
+    "year": 2015,
+    "energyTwh": 549.27,
+    "electricityTwh": 128.35,
+    "energyPerGdp": 1.275
+  },
+  {
+    "iso3": "NOR",
+    "year": 2016,
+    "energyTwh": 557.634,
+    "electricityTwh": 131.62,
+    "energyPerGdp": 1.28
+  },
+  {
+    "iso3": "NOR",
+    "year": 2017,
+    "energyTwh": 560.158,
+    "electricityTwh": 133.11,
+    "energyPerGdp": 1.254
+  },
+  {
+    "iso3": "NOR",
+    "year": 2018,
+    "energyTwh": 551.629,
+    "electricityTwh": 135.79,
+    "energyPerGdp": 1.225
+  },
+  {
+    "iso3": "NOR",
+    "year": 2019,
+    "energyTwh": 515.945,
+    "electricityTwh": 133.87,
+    "energyPerGdp": 1.133
+  },
+  {
+    "iso3": "NOR",
+    "year": 2020,
+    "energyTwh": 556.381,
+    "electricityTwh": 133.85,
+    "energyPerGdp": 1.238
+  },
+  {
+    "iso3": "PHL",
+    "year": 2000,
+    "energyTwh": 307.714,
+    "electricityTwh": 45.3,
+    "energyPerGdp": 0.94
+  },
+  {
+    "iso3": "PHL",
+    "year": 2001,
+    "energyTwh": 300.852,
+    "electricityTwh": 47.05,
+    "energyPerGdp": 0.886
+  },
+  {
+    "iso3": "PHL",
+    "year": 2002,
+    "energyTwh": 302.286,
+    "electricityTwh": 48.46,
+    "energyPerGdp": 0.852
+  },
+  {
+    "iso3": "PHL",
+    "year": 2003,
+    "energyTwh": 311.884,
+    "electricityTwh": 52.94,
+    "energyPerGdp": 0.83
+  },
+  {
+    "iso3": "PHL",
+    "year": 2004,
+    "energyTwh": 319.261,
+    "electricityTwh": 55.94,
+    "energyPerGdp": 0.79
+  },
+  {
+    "iso3": "PHL",
+    "year": 2005,
+    "energyTwh": 319.341,
+    "electricityTwh": 56.57,
+    "energyPerGdp": 0.748
+  },
+  {
+    "iso3": "PHL",
+    "year": 2006,
+    "energyTwh": 305.31,
+    "electricityTwh": 56.78,
+    "energyPerGdp": 0.674
+  },
+  {
+    "iso3": "PHL",
+    "year": 2007,
+    "energyTwh": 316.799,
+    "electricityTwh": 59.62,
+    "energyPerGdp": 0.651
+  },
+  {
+    "iso3": "PHL",
+    "year": 2008,
+    "energyTwh": 327.548,
+    "electricityTwh": 60.82,
+    "energyPerGdp": 0.641
+  },
+  {
+    "iso3": "PHL",
+    "year": 2009,
+    "energyTwh": 331.402,
+    "electricityTwh": 61.92,
+    "energyPerGdp": 0.636
+  },
+  {
+    "iso3": "PHL",
+    "year": 2010,
+    "energyTwh": 341.031,
+    "electricityTwh": 67.73,
+    "energyPerGdp": 0.603
+  },
+  {
+    "iso3": "PHL",
+    "year": 2011,
+    "energyTwh": 347.837,
+    "electricityTwh": 69.15,
+    "energyPerGdp": 0.589
+  },
+  {
+    "iso3": "PHL",
+    "year": 2012,
+    "energyTwh": 359.886,
+    "electricityTwh": 72.89,
+    "energyPerGdp": 0.57
+  },
+  {
+    "iso3": "PHL",
+    "year": 2013,
+    "energyTwh": 385.732,
+    "electricityTwh": 75.23,
+    "energyPerGdp": 0.572
+  },
+  {
+    "iso3": "PHL",
+    "year": 2014,
+    "energyTwh": 405.675,
+    "electricityTwh": 77.23,
+    "energyPerGdp": 0.566
+  },
+  {
+    "iso3": "PHL",
+    "year": 2015,
+    "energyTwh": 444.452,
+    "electricityTwh": 82.4,
+    "energyPerGdp": 0.583
+  },
+  {
+    "iso3": "PHL",
+    "year": 2016,
+    "energyTwh": 485.422,
+    "electricityTwh": 90.79,
+    "energyPerGdp": 0.594
+  },
+  {
+    "iso3": "PHL",
+    "year": 2017,
+    "energyTwh": 532.517,
+    "electricityTwh": 94.36,
+    "energyPerGdp": 0.609
+  },
+  {
+    "iso3": "PHL",
+    "year": 2018,
+    "energyTwh": 550.443,
+    "electricityTwh": 99.74,
+    "energyPerGdp": 0.592
+  },
+  {
+    "iso3": "PHL",
+    "year": 2019,
+    "energyTwh": 566.121,
+    "electricityTwh": 106.03,
+    "energyPerGdp": 0.574
+  },
+  {
+    "iso3": "PHL",
+    "year": 2020,
+    "energyTwh": 513.758,
+    "electricityTwh": 101.75,
+    "energyPerGdp": 0.576
+  },
+  {
+    "iso3": "POL",
+    "year": 2000,
+    "energyTwh": 1017.525,
+    "electricityTwh": 136.81,
+    "energyPerGdp": 2.084
+  },
+  {
+    "iso3": "POL",
+    "year": 2001,
+    "energyTwh": 1010.456,
+    "electricityTwh": 136.99,
+    "energyPerGdp": 2.025
+  },
+  {
+    "iso3": "POL",
+    "year": 2002,
+    "energyTwh": 999.579,
+    "electricityTwh": 135.42,
+    "energyPerGdp": 1.944
+  },
+  {
+    "iso3": "POL",
+    "year": 2003,
+    "energyTwh": 1034.207,
+    "electricityTwh": 139.85,
+    "energyPerGdp": 1.925
+  },
+  {
+    "iso3": "POL",
+    "year": 2004,
+    "energyTwh": 1041.219,
+    "electricityTwh": 143.25,
+    "energyPerGdp": 1.825
+  },
+  {
+    "iso3": "POL",
+    "year": 2005,
+    "energyTwh": 1061.937,
+    "electricityTwh": 144.1,
+    "energyPerGdp": 1.782
+  },
+  {
+    "iso3": "POL",
+    "year": 2006,
+    "energyTwh": 1110.359,
+    "electricityTwh": 149.71,
+    "energyPerGdp": 1.738
+  },
+  {
+    "iso3": "POL",
+    "year": 2007,
+    "energyTwh": 1104.644,
+    "electricityTwh": 153.17,
+    "energyPerGdp": 1.6
+  },
+  {
+    "iso3": "POL",
+    "year": 2008,
+    "energyTwh": 1124.428,
+    "electricityTwh": 153.83,
+    "energyPerGdp": 1.548
+  },
+  {
+    "iso3": "POL",
+    "year": 2009,
+    "energyTwh": 1085.191,
+    "electricityTwh": 148.67,
+    "energyPerGdp": 1.427
+  },
+  {
+    "iso3": "POL",
+    "year": 2010,
+    "energyTwh": 1157.25,
+    "electricityTwh": 155.42,
+    "energyPerGdp": 1.455
+  },
+  {
+    "iso3": "POL",
+    "year": 2011,
+    "energyTwh": 1162.666,
+    "electricityTwh": 157.63,
+    "energyPerGdp": 1.379
+  },
+  {
+    "iso3": "POL",
+    "year": 2012,
+    "energyTwh": 1127.927,
+    "electricityTwh": 158.64,
+    "energyPerGdp": 1.317
+  },
+  {
+    "iso3": "POL",
+    "year": 2013,
+    "energyTwh": 1131.318,
+    "electricityTwh": 159.26,
+    "energyPerGdp": 1.31
+  },
+  {
+    "iso3": "POL",
+    "year": 2014,
+    "energyTwh": 1089.354,
+    "electricityTwh": 160.52,
+    "energyPerGdp": 1.215
+  },
+  {
+    "iso3": "POL",
+    "year": 2015,
+    "energyTwh": 1103.013,
+    "electricityTwh": 163.97,
+    "energyPerGdp": 1.178
+  },
+  {
+    "iso3": "POL",
+    "year": 2016,
+    "energyTwh": 1150.245,
+    "electricityTwh": 168,
+    "energyPerGdp": 1.194
+  },
+  {
+    "iso3": "POL",
+    "year": 2017,
+    "energyTwh": 1208.289,
+    "electricityTwh": 172.2,
+    "energyPerGdp": 1.193
+  },
+  {
+    "iso3": "POL",
+    "year": 2018,
+    "energyTwh": 1222.083,
+    "electricityTwh": 175.12,
+    "energyPerGdp": 1.138
+  },
+  {
+    "iso3": "POL",
+    "year": 2019,
+    "energyTwh": 1187.268,
+    "electricityTwh": 173.84,
+    "energyPerGdp": 1.059
+  },
+  {
+    "iso3": "POL",
+    "year": 2020,
+    "energyTwh": 1139.234,
+    "electricityTwh": 170.42,
+    "energyPerGdp": 1.037
+  },
+  {
+    "iso3": "RUS",
+    "year": 2000,
+    "energyTwh": 7214.09,
+    "electricityTwh": 863.7,
+    "energyPerGdp": 4.663
+  },
+  {
+    "iso3": "RUS",
+    "year": 2001,
+    "energyTwh": 7328.268,
+    "electricityTwh": 875.41,
+    "energyPerGdp": 4.407
+  },
+  {
+    "iso3": "RUS",
+    "year": 2002,
+    "energyTwh": 7298.46,
+    "electricityTwh": 878.34,
+    "energyPerGdp": 4.097
+  },
+  {
+    "iso3": "RUS",
+    "year": 2003,
+    "energyTwh": 7448.467,
+    "electricityTwh": 902.91,
+    "energyPerGdp": 3.808
+  },
+  {
+    "iso3": "RUS",
+    "year": 2004,
+    "energyTwh": 7514.088,
+    "electricityTwh": 924.29,
+    "energyPerGdp": 3.505
+  },
+  {
+    "iso3": "RUS",
+    "year": 2005,
+    "energyTwh": 7503.903,
+    "electricityTwh": 941.73,
+    "energyPerGdp": 3.219
+  },
+  {
+    "iso3": "RUS",
+    "year": 2006,
+    "energyTwh": 7836.937,
+    "electricityTwh": 976.31,
+    "energyPerGdp": 3.042
+  },
+  {
+    "iso3": "RUS",
+    "year": 2007,
+    "energyTwh": 7878.335,
+    "electricityTwh": 1005.9,
+    "energyPerGdp": 2.756
+  },
+  {
+    "iso3": "RUS",
+    "year": 2008,
+    "energyTwh": 7914.626,
+    "electricityTwh": 1022.37,
+    "energyPerGdp": 2.571
+  },
+  {
+    "iso3": "RUS",
+    "year": 2009,
+    "energyTwh": 7522.19,
+    "electricityTwh": 978.24,
+    "energyPerGdp": 2.591
+  },
+  {
+    "iso3": "RUS",
+    "year": 2010,
+    "energyTwh": 7814.236,
+    "electricityTwh": 1020.57,
+    "energyPerGdp": 2.516
+  },
+  {
+    "iso3": "RUS",
+    "year": 2011,
+    "energyTwh": 8080.549,
+    "electricityTwh": 1032.31,
+    "energyPerGdp": 2.444
+  },
+  {
+    "iso3": "RUS",
+    "year": 2012,
+    "energyTwh": 8128.363,
+    "electricityTwh": 1052.79,
+    "energyPerGdp": 2.363
+  },
+  {
+    "iso3": "RUS",
+    "year": 2013,
+    "energyTwh": 8032.525,
+    "electricityTwh": 1045.4,
+    "energyPerGdp": 2.295
+  },
+  {
+    "iso3": "RUS",
+    "year": 2014,
+    "energyTwh": 8057.762,
+    "electricityTwh": 1056.15,
+    "energyPerGdp": 2.285
+  },
+  {
+    "iso3": "RUS",
+    "year": 2015,
+    "energyTwh": 7930.555,
+    "electricityTwh": 1055.89,
+    "energyPerGdp": 2.294
+  },
+  {
+    "iso3": "RUS",
+    "year": 2016,
+    "energyTwh": 8086.063,
+    "electricityTwh": 1076.47,
+    "energyPerGdp": 2.335
+  },
+  {
+    "iso3": "RUS",
+    "year": 2017,
+    "energyTwh": 8135.743,
+    "electricityTwh": 1080.57,
+    "energyPerGdp": 2.307
+  },
+  {
+    "iso3": "RUS",
+    "year": 2018,
+    "energyTwh": 8432.209,
+    "electricityTwh": 1096.59,
+    "energyPerGdp": 2.326
+  },
+  {
+    "iso3": "RUS",
+    "year": 2019,
+    "energyTwh": 8370.03,
+    "electricityTwh": 1099.73,
+    "energyPerGdp": 2.259
+  },
+  {
+    "iso3": "RUS",
+    "year": 2020,
+    "energyTwh": 8075.713,
+    "electricityTwh": 1074.68,
+    "energyPerGdp": 2.239
+  },
+  {
+    "iso3": "SAU",
+    "year": 2000,
+    "energyTwh": 1334.88,
+    "electricityTwh": 138.69,
+    "energyPerGdp": 2.734
+  },
+  {
+    "iso3": "SAU",
+    "year": 2001,
+    "energyTwh": 1422.332,
+    "electricityTwh": 146.09,
+    "energyPerGdp": 2.806
+  },
+  {
+    "iso3": "SAU",
+    "year": 2002,
+    "energyTwh": 1481.383,
+    "electricityTwh": 154.91,
+    "energyPerGdp": 2.858
+  },
+  {
+    "iso3": "SAU",
+    "year": 2003,
+    "energyTwh": 1569.191,
+    "electricityTwh": 166.58,
+    "energyPerGdp": 2.584
+  },
+  {
+    "iso3": "SAU",
+    "year": 2004,
+    "energyTwh": 1702.448,
+    "electricityTwh": 173.41,
+    "energyPerGdp": 2.464
+  },
+  {
+    "iso3": "SAU",
+    "year": 2005,
+    "energyTwh": 1811.106,
+    "electricityTwh": 191.05,
+    "energyPerGdp": 2.355
+  },
+  {
+    "iso3": "SAU",
+    "year": 2006,
+    "energyTwh": 1900.17,
+    "electricityTwh": 196.31,
+    "energyPerGdp": 2.279
+  },
+  {
+    "iso3": "SAU",
+    "year": 2007,
+    "energyTwh": 1944.057,
+    "electricityTwh": 204.43,
+    "energyPerGdp": 2.17
+  },
+  {
+    "iso3": "SAU",
+    "year": 2008,
+    "energyTwh": 2128.464,
+    "electricityTwh": 204.2,
+    "energyPerGdp": 2.117
+  },
+  {
+    "iso3": "SAU",
+    "year": 2009,
+    "energyTwh": 2205.138,
+    "electricityTwh": 217.31,
+    "energyPerGdp": 2.119
+  },
+  {
+    "iso3": "SAU",
+    "year": 2010,
+    "energyTwh": 2451.107,
+    "electricityTwh": 248.77,
+    "energyPerGdp": 2.119
+  },
+  {
+    "iso3": "SAU",
+    "year": 2011,
+    "energyTwh": 2557.291,
+    "electricityTwh": 259.08,
+    "energyPerGdp": 1.897
+  },
+  {
+    "iso3": "SAU",
+    "year": 2012,
+    "energyTwh": 2714.211,
+    "electricityTwh": 281.58,
+    "energyPerGdp": 1.91
+  },
+  {
+    "iso3": "SAU",
+    "year": 2013,
+    "energyTwh": 2731.22,
+    "electricityTwh": 294.67,
+    "energyPerGdp": 1.869
+  },
+  {
+    "iso3": "SAU",
+    "year": 2014,
+    "energyTwh": 2931.717,
+    "electricityTwh": 328.15,
+    "energyPerGdp": 1.928
+  },
+  {
+    "iso3": "SAU",
+    "year": 2015,
+    "energyTwh": 3056.625,
+    "electricityTwh": 350.59,
+    "energyPerGdp": 1.92
+  },
+  {
+    "iso3": "SAU",
+    "year": 2016,
+    "energyTwh": 3179.844,
+    "electricityTwh": 356.94,
+    "energyPerGdp": 1.952
+  },
+  {
+    "iso3": "SAU",
+    "year": 2017,
+    "energyTwh": 3181.819,
+    "electricityTwh": 394.96,
+    "energyPerGdp": 1.954
+  },
+  {
+    "iso3": "SAU",
+    "year": 2018,
+    "energyTwh": 3101.678,
+    "electricityTwh": 374.74,
+    "energyPerGdp": 1.854
+  },
+  {
+    "iso3": "SAU",
+    "year": 2019,
+    "energyTwh": 2967.379,
+    "electricityTwh": 378.85,
+    "energyPerGdp": 1.759
+  },
+  {
+    "iso3": "SAU",
+    "year": 2020,
+    "energyTwh": 2888.253,
+    "electricityTwh": 380.53,
+    "energyPerGdp": 1.79
+  },
+  {
+    "iso3": "SGP",
+    "year": 2000,
+    "energyTwh": 443.014,
+    "electricityTwh": 31.67,
+    "energyPerGdp": 2.912
+  },
+  {
+    "iso3": "SGP",
+    "year": 2001,
+    "energyTwh": 500.721,
+    "electricityTwh": 33.06,
+    "energyPerGdp": 3.282
+  },
+  {
+    "iso3": "SGP",
+    "year": 2002,
+    "energyTwh": 482.24,
+    "electricityTwh": 34.66,
+    "energyPerGdp": 3.052
+  },
+  {
+    "iso3": "SGP",
+    "year": 2003,
+    "energyTwh": 454.274,
+    "electricityTwh": 35.32,
+    "energyPerGdp": 2.834
+  },
+  {
+    "iso3": "SGP",
+    "year": 2004,
+    "energyTwh": 513.521,
+    "electricityTwh": 36.82,
+    "energyPerGdp": 2.926
+  },
+  {
+    "iso3": "SGP",
+    "year": 2005,
+    "energyTwh": 542.302,
+    "electricityTwh": 38.22,
+    "energyPerGdp": 2.844
+  },
+  {
+    "iso3": "SGP",
+    "year": 2006,
+    "energyTwh": 598.825,
+    "electricityTwh": 39.49,
+    "energyPerGdp": 2.83
+  },
+  {
+    "iso3": "SGP",
+    "year": 2007,
+    "energyTwh": 648.487,
+    "electricityTwh": 41.13,
+    "energyPerGdp": 2.726
+  },
+  {
+    "iso3": "SGP",
+    "year": 2008,
+    "energyTwh": 690.6,
+    "electricityTwh": 41.67,
+    "energyPerGdp": 2.735
+  },
+  {
+    "iso3": "SGP",
+    "year": 2009,
+    "energyTwh": 742.003,
+    "electricityTwh": 41.8,
+    "energyPerGdp": 2.897
+  },
+  {
+    "iso3": "SGP",
+    "year": 2010,
+    "energyTwh": 792.033,
+    "electricityTwh": 45.36,
+    "energyPerGdp": 2.662
+  },
+  {
+    "iso3": "SGP",
+    "year": 2011,
+    "energyTwh": 824.16,
+    "electricityTwh": 46,
+    "energyPerGdp": 2.578
+  },
+  {
+    "iso3": "SGP",
+    "year": 2012,
+    "energyTwh": 831.272,
+    "electricityTwh": 46.94,
+    "energyPerGdp": 2.49
+  },
+  {
+    "iso3": "SGP",
+    "year": 2013,
+    "energyTwh": 843.129,
+    "electricityTwh": 47.97,
+    "energyPerGdp": 2.409
+  },
+  {
+    "iso3": "SGP",
+    "year": 2014,
+    "energyTwh": 860.464,
+    "electricityTwh": 49.3,
+    "energyPerGdp": 2.365
+  },
+  {
+    "iso3": "SGP",
+    "year": 2015,
+    "energyTwh": 911.619,
+    "electricityTwh": 50.28,
+    "energyPerGdp": 2.434
+  },
+  {
+    "iso3": "SGP",
+    "year": 2016,
+    "energyTwh": 960.892,
+    "electricityTwh": 51.59,
+    "energyPerGdp": 2.476
+  },
+  {
+    "iso3": "SGP",
+    "year": 2017,
+    "energyTwh": 986.095,
+    "electricityTwh": 52.28,
+    "energyPerGdp": 2.431
+  },
+  {
+    "iso3": "SGP",
+    "year": 2018,
+    "energyTwh": 993.577,
+    "electricityTwh": 52.97,
+    "energyPerGdp": 2.364
+  },
+  {
+    "iso3": "SGP",
+    "year": 2019,
+    "energyTwh": 974.507,
+    "electricityTwh": 54.14,
+    "energyPerGdp": 2.289
+  },
+  {
+    "iso3": "SGP",
+    "year": 2020,
+    "energyTwh": 913.371,
+    "electricityTwh": 53.07,
+    "energyPerGdp": 2.232
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2000,
+    "energyTwh": 1185.383,
+    "electricityTwh": 222.99,
+    "energyPerGdp": 3.329
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2001,
+    "energyTwh": 1191.536,
+    "electricityTwh": 212.29,
+    "energyPerGdp": 3.178
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2002,
+    "energyTwh": 1161.125,
+    "electricityTwh": 222.83,
+    "energyPerGdp": 2.931
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2003,
+    "energyTwh": 1257.958,
+    "electricityTwh": 232.17,
+    "energyPerGdp": 3.041
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2004,
+    "energyTwh": 1372.773,
+    "electricityTwh": 241.17,
+    "energyPerGdp": 3.125
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2005,
+    "energyTwh": 1299.322,
+    "electricityTwh": 242.59,
+    "energyPerGdp": 2.763
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2006,
+    "energyTwh": 1326.061,
+    "electricityTwh": 250.85,
+    "energyPerGdp": 2.623
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2007,
+    "energyTwh": 1362.193,
+    "electricityTwh": 260.34,
+    "energyPerGdp": 2.509
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2008,
+    "energyTwh": 1459.697,
+    "electricityTwh": 254.69,
+    "energyPerGdp": 2.553
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2009,
+    "energyTwh": 1453.214,
+    "electricityTwh": 247.8,
+    "energyPerGdp": 2.528
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2010,
+    "energyTwh": 1463.989,
+    "electricityTwh": 257.12,
+    "energyPerGdp": 2.409
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2011,
+    "energyTwh": 1446.214,
+    "electricityTwh": 259.41,
+    "energyPerGdp": 2.241
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2012,
+    "energyTwh": 1424.104,
+    "electricityTwh": 252.84,
+    "energyPerGdp": 2.155
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2013,
+    "energyTwh": 1430.569,
+    "electricityTwh": 251.45,
+    "energyPerGdp": 2.112
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2014,
+    "energyTwh": 1448.045,
+    "electricityTwh": 252.11,
+    "energyPerGdp": 2.108
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2015,
+    "energyTwh": 1415.416,
+    "electricityTwh": 248.5,
+    "energyPerGdp": 2.034
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2016,
+    "energyTwh": 1480.061,
+    "electricityTwh": 246.82,
+    "energyPerGdp": 2.113
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2017,
+    "energyTwh": 1475.142,
+    "electricityTwh": 248.51,
+    "energyPerGdp": 2.082
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2018,
+    "energyTwh": 1409.859,
+    "electricityTwh": 251.6,
+    "energyPerGdp": 1.96
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2019,
+    "energyTwh": 1471.708,
+    "electricityTwh": 247.9,
+    "energyPerGdp": 2.039
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2020,
+    "energyTwh": 1399.597,
+    "electricityTwh": 236.92,
+    "energyPerGdp": 2.071
+  },
+  {
+    "iso3": "KOR",
+    "year": 2000,
+    "energyTwh": 2260.798,
+    "electricityTwh": 290.45,
+    "energyPerGdp": 2.081
+  },
+  {
+    "iso3": "KOR",
+    "year": 2001,
+    "energyTwh": 2315.477,
+    "electricityTwh": 309.88,
+    "energyPerGdp": 2.053
+  },
+  {
+    "iso3": "KOR",
+    "year": 2002,
+    "energyTwh": 2420.716,
+    "electricityTwh": 332.01,
+    "energyPerGdp": 2.012
+  },
+  {
+    "iso3": "KOR",
+    "year": 2003,
+    "energyTwh": 2497.259,
+    "electricityTwh": 347.77,
+    "energyPerGdp": 2.031
+  },
+  {
+    "iso3": "KOR",
+    "year": 2004,
+    "energyTwh": 2564.583,
+    "electricityTwh": 368.02,
+    "energyPerGdp": 2.002
+  },
+  {
+    "iso3": "KOR",
+    "year": 2005,
+    "energyTwh": 2642.637,
+    "electricityTwh": 389.47,
+    "energyPerGdp": 1.998
+  },
+  {
+    "iso3": "KOR",
+    "year": 2006,
+    "energyTwh": 2686.042,
+    "electricityTwh": 402.99,
+    "energyPerGdp": 1.945
+  },
+  {
+    "iso3": "KOR",
+    "year": 2007,
+    "energyTwh": 2765.685,
+    "electricityTwh": 425.41,
+    "energyPerGdp": 1.912
+  },
+  {
+    "iso3": "KOR",
+    "year": 2008,
+    "energyTwh": 2816.136,
+    "electricityTwh": 442.61,
+    "energyPerGdp": 1.906
+  },
+  {
+    "iso3": "KOR",
+    "year": 2009,
+    "energyTwh": 2832.924,
+    "electricityTwh": 452.45,
+    "energyPerGdp": 1.917
+  },
+  {
+    "iso3": "KOR",
+    "year": 2010,
+    "energyTwh": 3056.228,
+    "electricityTwh": 495.03,
+    "energyPerGdp": 1.956
+  },
+  {
+    "iso3": "KOR",
+    "year": 2011,
+    "energyTwh": 3208.351,
+    "electricityTwh": 518.16,
+    "energyPerGdp": 1.994
+  },
+  {
+    "iso3": "KOR",
+    "year": 2012,
+    "energyTwh": 3242.844,
+    "electricityTwh": 531.21,
+    "energyPerGdp": 1.968
+  },
+  {
+    "iso3": "KOR",
+    "year": 2013,
+    "energyTwh": 3242.374,
+    "electricityTwh": 537.16,
+    "energyPerGdp": 1.907
+  },
+  {
+    "iso3": "KOR",
+    "year": 2014,
+    "energyTwh": 3269.37,
+    "electricityTwh": 540.38,
+    "energyPerGdp": 1.863
+  },
+  {
+    "iso3": "KOR",
+    "year": 2015,
+    "energyTwh": 3320.509,
+    "electricityTwh": 547.8,
+    "energyPerGdp": 1.841
+  },
+  {
+    "iso3": "KOR",
+    "year": 2016,
+    "energyTwh": 3438.942,
+    "electricityTwh": 560.98,
+    "energyPerGdp": 1.852
+  },
+  {
+    "iso3": "KOR",
+    "year": 2017,
+    "energyTwh": 3479.517,
+    "electricityTwh": 576.41,
+    "energyPerGdp": 1.816
+  },
+  {
+    "iso3": "KOR",
+    "year": 2018,
+    "energyTwh": 3562.572,
+    "electricityTwh": 592.91,
+    "energyPerGdp": 1.807
+  },
+  {
+    "iso3": "KOR",
+    "year": 2019,
+    "energyTwh": 3515.935,
+    "electricityTwh": 586.8,
+    "energyPerGdp": 1.744
+  },
+  {
+    "iso3": "KOR",
+    "year": 2020,
+    "energyTwh": 3389.709,
+    "electricityTwh": 577.11,
+    "energyPerGdp": 1.694
+  },
+  {
+    "iso3": "ESP",
+    "year": 2000,
+    "energyTwh": 1525.348,
+    "electricityTwh": 225.36,
+    "energyPerGdp": 1.393
+  },
+  {
+    "iso3": "ESP",
+    "year": 2001,
+    "energyTwh": 1587.078,
+    "electricityTwh": 236.52,
+    "energyPerGdp": 1.383
+  },
+  {
+    "iso3": "ESP",
+    "year": 2002,
+    "energyTwh": 1614.626,
+    "electricityTwh": 245.24,
+    "energyPerGdp": 1.355
+  },
+  {
+    "iso3": "ESP",
+    "year": 2003,
+    "energyTwh": 1694.781,
+    "electricityTwh": 258.56,
+    "energyPerGdp": 1.367
+  },
+  {
+    "iso3": "ESP",
+    "year": 2004,
+    "energyTwh": 1744.459,
+    "electricityTwh": 273.58,
+    "energyPerGdp": 1.352
+  },
+  {
+    "iso3": "ESP",
+    "year": 2005,
+    "energyTwh": 1770.33,
+    "electricityTwh": 288.12,
+    "energyPerGdp": 1.312
+  },
+  {
+    "iso3": "ESP",
+    "year": 2006,
+    "energyTwh": 1783.067,
+    "electricityTwh": 292.31,
+    "energyPerGdp": 1.259
+  },
+  {
+    "iso3": "ESP",
+    "year": 2007,
+    "energyTwh": 1828.408,
+    "electricityTwh": 296.11,
+    "energyPerGdp": 1.234
+  },
+  {
+    "iso3": "ESP",
+    "year": 2008,
+    "energyTwh": 1774.594,
+    "electricityTwh": 298.75,
+    "energyPerGdp": 1.175
+  },
+  {
+    "iso3": "ESP",
+    "year": 2009,
+    "energyTwh": 1652.099,
+    "electricityTwh": 282.62,
+    "energyPerGdp": 1.125
+  },
+  {
+    "iso3": "ESP",
+    "year": 2010,
+    "energyTwh": 1692.348,
+    "electricityTwh": 289.47,
+    "energyPerGdp": 1.143
+  },
+  {
+    "iso3": "ESP",
+    "year": 2011,
+    "energyTwh": 1661.356,
+    "electricityTwh": 285.45,
+    "energyPerGdp": 1.125
+  },
+  {
+    "iso3": "ESP",
+    "year": 2012,
+    "energyTwh": 1647.511,
+    "electricityTwh": 282.75,
+    "energyPerGdp": 1.149
+  },
+  {
+    "iso3": "ESP",
+    "year": 2013,
+    "energyTwh": 1578.531,
+    "electricityTwh": 274.71,
+    "energyPerGdp": 1.117
+  },
+  {
+    "iso3": "ESP",
+    "year": 2014,
+    "energyTwh": 1554.219,
+    "electricityTwh": 271.03,
+    "energyPerGdp": 1.085
+  },
+  {
+    "iso3": "ESP",
+    "year": 2015,
+    "energyTwh": 1573.144,
+    "electricityTwh": 277.04,
+    "energyPerGdp": 1.057
+  },
+  {
+    "iso3": "ESP",
+    "year": 2016,
+    "energyTwh": 1582.913,
+    "electricityTwh": 278.37,
+    "energyPerGdp": 1.032
+  },
+  {
+    "iso3": "ESP",
+    "year": 2017,
+    "energyTwh": 1602.043,
+    "electricityTwh": 281.55,
+    "energyPerGdp": 1.015
+  },
+  {
+    "iso3": "ESP",
+    "year": 2018,
+    "energyTwh": 1628.672,
+    "electricityTwh": 282.5,
+    "energyPerGdp": 1.008
+  },
+  {
+    "iso3": "ESP",
+    "year": 2019,
+    "energyTwh": 1583.871,
+    "electricityTwh": 277.38,
+    "energyPerGdp": 0.962
+  },
+  {
+    "iso3": "ESP",
+    "year": 2020,
+    "energyTwh": 1422.96,
+    "electricityTwh": 262.75,
+    "energyPerGdp": 0.974
+  },
+  {
+    "iso3": "SWE",
+    "year": 2000,
+    "energyTwh": 651.783,
+    "electricityTwh": 149.91,
+    "energyPerGdp": 2.148
+  },
+  {
+    "iso3": "SWE",
+    "year": 2001,
+    "energyTwh": 695.756,
+    "electricityTwh": 154.31,
+    "energyPerGdp": 2.256
+  },
+  {
+    "iso3": "SWE",
+    "year": 2002,
+    "energyTwh": 649.472,
+    "electricityTwh": 152.06,
+    "energyPerGdp": 2.046
+  },
+  {
+    "iso3": "SWE",
+    "year": 2003,
+    "energyTwh": 609.237,
+    "electricityTwh": 148.22,
+    "energyPerGdp": 1.867
+  },
+  {
+    "iso3": "SWE",
+    "year": 2004,
+    "energyTwh": 664.597,
+    "electricityTwh": 149.46,
+    "energyPerGdp": 1.944
+  },
+  {
+    "iso3": "SWE",
+    "year": 2005,
+    "energyTwh": 673.01,
+    "electricityTwh": 150.97,
+    "energyPerGdp": 1.898
+  },
+  {
+    "iso3": "SWE",
+    "year": 2006,
+    "energyTwh": 630.143,
+    "electricityTwh": 149.32,
+    "energyPerGdp": 1.693
+  },
+  {
+    "iso3": "SWE",
+    "year": 2007,
+    "energyTwh": 641.107,
+    "electricityTwh": 150.14,
+    "energyPerGdp": 1.653
+  },
+  {
+    "iso3": "SWE",
+    "year": 2008,
+    "energyTwh": 638.565,
+    "electricityTwh": 147.94,
+    "energyPerGdp": 1.642
+  },
+  {
+    "iso3": "SWE",
+    "year": 2009,
+    "energyTwh": 579.813,
+    "electricityTwh": 141.29,
+    "energyPerGdp": 1.554
+  },
+  {
+    "iso3": "SWE",
+    "year": 2010,
+    "energyTwh": 621.735,
+    "electricityTwh": 150.53,
+    "energyPerGdp": 1.555
+  },
+  {
+    "iso3": "SWE",
+    "year": 2011,
+    "energyTwh": 612.016,
+    "electricityTwh": 143.05,
+    "energyPerGdp": 1.539
+  },
+  {
+    "iso3": "SWE",
+    "year": 2012,
+    "energyTwh": 645.245,
+    "electricityTwh": 146.87,
+    "energyPerGdp": 1.632
+  },
+  {
+    "iso3": "SWE",
+    "year": 2013,
+    "energyTwh": 603.543,
+    "electricityTwh": 143.03,
+    "energyPerGdp": 1.509
+  },
+  {
+    "iso3": "SWE",
+    "year": 2014,
+    "energyTwh": 600.777,
+    "electricityTwh": 137.94,
+    "energyPerGdp": 1.463
+  },
+  {
+    "iso3": "SWE",
+    "year": 2015,
+    "energyTwh": 622.062,
+    "electricityTwh": 139.4,
+    "energyPerGdp": 1.45
+  },
+  {
+    "iso3": "SWE",
+    "year": 2016,
+    "energyTwh": 609.401,
+    "electricityTwh": 144.16,
+    "energyPerGdp": 1.392
+  },
+  {
+    "iso3": "SWE",
+    "year": 2017,
+    "energyTwh": 631.343,
+    "electricityTwh": 145.24,
+    "energyPerGdp": 1.406
+  },
+  {
+    "iso3": "SWE",
+    "year": 2018,
+    "energyTwh": 609.195,
+    "electricityTwh": 146.14,
+    "energyPerGdp": 1.33
+  },
+  {
+    "iso3": "SWE",
+    "year": 2019,
+    "energyTwh": 625.819,
+    "electricityTwh": 142.26,
+    "energyPerGdp": 1.34
+  },
+  {
+    "iso3": "SWE",
+    "year": 2020,
+    "energyTwh": 600.279,
+    "electricityTwh": 138.78,
+    "energyPerGdp": 1.314
+  },
+  {
+    "iso3": "CHE",
+    "year": 2000,
+    "energyTwh": 364.336,
+    "electricityTwh": 59.05,
+    "energyPerGdp": 1.155
+  },
+  {
+    "iso3": "CHE",
+    "year": 2001,
+    "energyTwh": 389.127,
+    "electricityTwh": 60.61,
+    "energyPerGdp": 1.195
+  },
+  {
+    "iso3": "CHE",
+    "year": 2002,
+    "energyTwh": 362.244,
+    "electricityTwh": 60.9,
+    "energyPerGdp": 1.092
+  },
+  {
+    "iso3": "CHE",
+    "year": 2003,
+    "energyTwh": 358.359,
+    "electricityTwh": 62.23,
+    "energyPerGdp": 1.06
+  },
+  {
+    "iso3": "CHE",
+    "year": 2004,
+    "energyTwh": 357.158,
+    "electricityTwh": 63.17,
+    "energyPerGdp": 1.009
+  },
+  {
+    "iso3": "CHE",
+    "year": 2005,
+    "energyTwh": 340.782,
+    "electricityTwh": 64.15,
+    "energyPerGdp": 0.918
+  },
+  {
+    "iso3": "CHE",
+    "year": 2006,
+    "energyTwh": 350.093,
+    "electricityTwh": 64.83,
+    "energyPerGdp": 0.891
+  },
+  {
+    "iso3": "CHE",
+    "year": 2007,
+    "energyTwh": 354.893,
+    "electricityTwh": 64.37,
+    "energyPerGdp": 0.851
+  },
+  {
+    "iso3": "CHE",
+    "year": 2008,
+    "energyTwh": 362.542,
+    "electricityTwh": 65.91,
+    "energyPerGdp": 0.836
+  },
+  {
+    "iso3": "CHE",
+    "year": 2009,
+    "energyTwh": 355.006,
+    "electricityTwh": 64.51,
+    "energyPerGdp": 0.822
+  },
+  {
+    "iso3": "CHE",
+    "year": 2010,
+    "energyTwh": 359.477,
+    "electricityTwh": 66.57,
+    "energyPerGdp": 0.797
+  },
+  {
+    "iso3": "CHE",
+    "year": 2011,
+    "energyTwh": 334.923,
+    "electricityTwh": 65.47,
+    "energyPerGdp": 0.717
+  },
+  {
+    "iso3": "CHE",
+    "year": 2012,
+    "energyTwh": 354.065,
+    "electricityTwh": 65.93,
+    "energyPerGdp": 0.749
+  },
+  {
+    "iso3": "CHE",
+    "year": 2013,
+    "energyTwh": 359.146,
+    "electricityTwh": 66.29,
+    "energyPerGdp": 0.747
+  },
+  {
+    "iso3": "CHE",
+    "year": 2014,
+    "energyTwh": 344.44,
+    "electricityTwh": 64.59,
+    "energyPerGdp": 0.7
+  },
+  {
+    "iso3": "CHE",
+    "year": 2015,
+    "energyTwh": 336.322,
+    "electricityTwh": 65.04,
+    "energyPerGdp": 0.672
+  },
+  {
+    "iso3": "CHE",
+    "year": 2016,
+    "energyTwh": 316.245,
+    "electricityTwh": 65.02,
+    "energyPerGdp": 0.619
+  },
+  {
+    "iso3": "CHE",
+    "year": 2017,
+    "energyTwh": 316.995,
+    "electricityTwh": 65.7,
+    "energyPerGdp": 0.612
+  },
+  {
+    "iso3": "CHE",
+    "year": 2018,
+    "energyTwh": 321.458,
+    "electricityTwh": 64.7,
+    "energyPerGdp": 0.604
+  },
+  {
+    "iso3": "CHE",
+    "year": 2019,
+    "energyTwh": 335.955,
+    "electricityTwh": 64.31,
+    "energyPerGdp": 0.624
+  },
+  {
+    "iso3": "CHE",
+    "year": 2020,
+    "energyTwh": 309.602,
+    "electricityTwh": 62.94,
+    "energyPerGdp": 0.589
+  },
+  {
+    "iso3": "THA",
+    "year": 2000,
+    "energyTwh": 741.691,
+    "electricityTwh": 98.34,
+    "energyPerGdp": 1.281
+  },
+  {
+    "iso3": "THA",
+    "year": 2001,
+    "energyTwh": 782.208,
+    "electricityTwh": 103.7,
+    "energyPerGdp": 1.311
+  },
+  {
+    "iso3": "THA",
+    "year": 2002,
+    "energyTwh": 847.941,
+    "electricityTwh": 111.06,
+    "energyPerGdp": 1.346
+  },
+  {
+    "iso3": "THA",
+    "year": 2003,
+    "energyTwh": 911.69,
+    "electricityTwh": 118.21,
+    "energyPerGdp": 1.355
+  },
+  {
+    "iso3": "THA",
+    "year": 2004,
+    "energyTwh": 989.731,
+    "electricityTwh": 127.25,
+    "energyPerGdp": 1.39
+  },
+  {
+    "iso3": "THA",
+    "year": 2005,
+    "energyTwh": 1021.117,
+    "electricityTwh": 134.3,
+    "energyPerGdp": 1.381
+  },
+  {
+    "iso3": "THA",
+    "year": 2006,
+    "energyTwh": 1042.998,
+    "electricityTwh": 141.35,
+    "energyPerGdp": 1.349
+  },
+  {
+    "iso3": "THA",
+    "year": 2007,
+    "energyTwh": 1078.653,
+    "electricityTwh": 146.27,
+    "energyPerGdp": 1.329
+  },
+  {
+    "iso3": "THA",
+    "year": 2008,
+    "energyTwh": 1078.545,
+    "electricityTwh": 147.26,
+    "energyPerGdp": 1.312
+  },
+  {
+    "iso3": "THA",
+    "year": 2009,
+    "energyTwh": 1108.913,
+    "electricityTwh": 147.05,
+    "energyPerGdp": 1.364
+  },
+  {
+    "iso3": "THA",
+    "year": 2010,
+    "energyTwh": 1179.445,
+    "electricityTwh": 163.51,
+    "energyPerGdp": 1.356
+  },
+  {
+    "iso3": "THA",
+    "year": 2011,
+    "energyTwh": 1212.482,
+    "electricityTwh": 162.74,
+    "energyPerGdp": 1.388
+  },
+  {
+    "iso3": "THA",
+    "year": 2012,
+    "energyTwh": 1292.871,
+    "electricityTwh": 177.58,
+    "energyPerGdp": 1.38
+  },
+  {
+    "iso3": "THA",
+    "year": 2013,
+    "energyTwh": 1312.864,
+    "electricityTwh": 179.93,
+    "energyPerGdp": 1.365
+  },
+  {
+    "iso3": "THA",
+    "year": 2014,
+    "energyTwh": 1357.17,
+    "electricityTwh": 183.95,
+    "energyPerGdp": 1.397
+  },
+  {
+    "iso3": "THA",
+    "year": 2015,
+    "energyTwh": 1377.446,
+    "electricityTwh": 189.98,
+    "energyPerGdp": 1.375
+  },
+  {
+    "iso3": "THA",
+    "year": 2016,
+    "energyTwh": 1405.572,
+    "electricityTwh": 198.21,
+    "energyPerGdp": 1.356
+  },
+  {
+    "iso3": "THA",
+    "year": 2017,
+    "energyTwh": 1432.683,
+    "electricityTwh": 200.05,
+    "energyPerGdp": 1.327
+  },
+  {
+    "iso3": "THA",
+    "year": 2018,
+    "energyTwh": 1478.376,
+    "electricityTwh": 203.34,
+    "energyPerGdp": 1.314
+  },
+  {
+    "iso3": "THA",
+    "year": 2019,
+    "energyTwh": 1479.745,
+    "electricityTwh": 209.17,
+    "energyPerGdp": 1.288
+  },
+  {
+    "iso3": "THA",
+    "year": 2020,
+    "energyTwh": 1379.634,
+    "electricityTwh": 203.41,
+    "energyPerGdp": 1.279
+  },
+  {
+    "iso3": "TUR",
+    "year": 2000,
+    "energyTwh": 863.54,
+    "electricityTwh": 127.73,
+    "energyPerGdp": 1.1
+  },
+  {
+    "iso3": "TUR",
+    "year": 2001,
+    "energyTwh": 784.469,
+    "electricityTwh": 126.39,
+    "energyPerGdp": 1.071
+  },
+  {
+    "iso3": "TUR",
+    "year": 2002,
+    "energyTwh": 859.186,
+    "electricityTwh": 131.61,
+    "energyPerGdp": 1.079
+  },
+  {
+    "iso3": "TUR",
+    "year": 2003,
+    "energyTwh": 909.418,
+    "electricityTwh": 140.11,
+    "energyPerGdp": 1.072
+  },
+  {
+    "iso3": "TUR",
+    "year": 2004,
+    "energyTwh": 973.841,
+    "electricityTwh": 149.07,
+    "energyPerGdp": 1.046
+  },
+  {
+    "iso3": "TUR",
+    "year": 2005,
+    "energyTwh": 996.115,
+    "electricityTwh": 160.47,
+    "energyPerGdp": 0.979
+  },
+  {
+    "iso3": "TUR",
+    "year": 2006,
+    "energyTwh": 1105.051,
+    "electricityTwh": 174.59,
+    "energyPerGdp": 1.007
+  },
+  {
+    "iso3": "TUR",
+    "year": 2007,
+    "energyTwh": 1173.72,
+    "electricityTwh": 189.96,
+    "energyPerGdp": 1.013
+  },
+  {
+    "iso3": "TUR",
+    "year": 2008,
+    "energyTwh": 1176.681,
+    "electricityTwh": 198.04,
+    "energyPerGdp": 0.997
+  },
+  {
+    "iso3": "TUR",
+    "year": 2009,
+    "energyTwh": 1192.739,
+    "electricityTwh": 194.08,
+    "energyPerGdp": 1.062
+  },
+  {
+    "iso3": "TUR",
+    "year": 2010,
+    "energyTwh": 1253.167,
+    "electricityTwh": 210.41,
+    "energyPerGdp": 1.01
+  },
+  {
+    "iso3": "TUR",
+    "year": 2011,
+    "energyTwh": 1337.026,
+    "electricityTwh": 230.3,
+    "energyPerGdp": 0.98
+  },
+  {
+    "iso3": "TUR",
+    "year": 2012,
+    "energyTwh": 1421.041,
+    "electricityTwh": 242.36,
+    "energyPerGdp": 0.994
+  },
+  {
+    "iso3": "TUR",
+    "year": 2013,
+    "energyTwh": 1412.188,
+    "electricityTwh": 246.35,
+    "energyPerGdp": 0.91
+  },
+  {
+    "iso3": "TUR",
+    "year": 2014,
+    "energyTwh": 1454.355,
+    "electricityTwh": 257.21,
+    "energyPerGdp": 0.893
+  },
+  {
+    "iso3": "TUR",
+    "year": 2015,
+    "energyTwh": 1589.021,
+    "electricityTwh": 265.71,
+    "energyPerGdp": 0.92
+  },
+  {
+    "iso3": "TUR",
+    "year": 2016,
+    "energyTwh": 1669.239,
+    "electricityTwh": 279.28,
+    "energyPerGdp": 0.935
+  },
+  {
+    "iso3": "TUR",
+    "year": 2017,
+    "energyTwh": 1787.342,
+    "electricityTwh": 296.71,
+    "energyPerGdp": 0.932
+  },
+  {
+    "iso3": "TUR",
+    "year": 2018,
+    "energyTwh": 1787.873,
+    "electricityTwh": 299.52,
+    "energyPerGdp": 0.905
+  },
+  {
+    "iso3": "TUR",
+    "year": 2019,
+    "energyTwh": 1849.129,
+    "electricityTwh": 299.6,
+    "energyPerGdp": 0.929
+  },
+  {
+    "iso3": "TUR",
+    "year": 2020,
+    "energyTwh": 1821.829,
+    "electricityTwh": 301.41,
+    "energyPerGdp": 0.898
+  },
+  {
+    "iso3": "ARE",
+    "year": 2000,
+    "energyTwh": 535.782,
+    "electricityTwh": 39.94,
+    "energyPerGdp": 3.338
+  },
+  {
+    "iso3": "ARE",
+    "year": 2001,
+    "energyTwh": 541.566,
+    "electricityTwh": 43.17,
+    "energyPerGdp": 3.055
+  },
+  {
+    "iso3": "ARE",
+    "year": 2002,
+    "energyTwh": 591.693,
+    "electricityTwh": 46.85,
+    "energyPerGdp": 3.028
+  },
+  {
+    "iso3": "ARE",
+    "year": 2003,
+    "energyTwh": 631.155,
+    "electricityTwh": 49.45,
+    "energyPerGdp": 2.811
+  },
+  {
+    "iso3": "ARE",
+    "year": 2004,
+    "energyTwh": 675.065,
+    "electricityTwh": 52.41,
+    "energyPerGdp": 2.678
+  },
+  {
+    "iso3": "ARE",
+    "year": 2005,
+    "energyTwh": 704.598,
+    "electricityTwh": 60.7,
+    "energyPerGdp": 2.685
+  },
+  {
+    "iso3": "ARE",
+    "year": 2006,
+    "energyTwh": 741.293,
+    "electricityTwh": 62.44,
+    "energyPerGdp": 2.412
+  },
+  {
+    "iso3": "ARE",
+    "year": 2007,
+    "energyTwh": 818.361,
+    "electricityTwh": 78.76,
+    "energyPerGdp": 2.225
+  },
+  {
+    "iso3": "ARE",
+    "year": 2008,
+    "energyTwh": 938.401,
+    "electricityTwh": 80.46,
+    "energyPerGdp": 2.019
+  },
+  {
+    "iso3": "ARE",
+    "year": 2009,
+    "energyTwh": 925.575,
+    "electricityTwh": 85.7,
+    "energyPerGdp": 1.926
+  },
+  {
+    "iso3": "ARE",
+    "year": 2010,
+    "energyTwh": 972.492,
+    "electricityTwh": 93.95,
+    "energyPerGdp": 1.984
+  },
+  {
+    "iso3": "ARE",
+    "year": 2011,
+    "energyTwh": 1020.931,
+    "electricityTwh": 99.11,
+    "energyPerGdp": 1.853
+  },
+  {
+    "iso3": "ARE",
+    "year": 2012,
+    "energyTwh": 1074.1,
+    "electricityTwh": 106.18,
+    "energyPerGdp": 1.86
+  },
+  {
+    "iso3": "ARE",
+    "year": 2013,
+    "energyTwh": 1131.859,
+    "electricityTwh": 109.97,
+    "energyPerGdp": 1.866
+  },
+  {
+    "iso3": "ARE",
+    "year": 2014,
+    "energyTwh": 1135.193,
+    "electricityTwh": 116.51,
+    "energyPerGdp": 1.797
+  },
+  {
+    "iso3": "ARE",
+    "year": 2015,
+    "energyTwh": 1223.079,
+    "electricityTwh": 127.37,
+    "energyPerGdp": 1.813
+  },
+  {
+    "iso3": "ARE",
+    "year": 2016,
+    "energyTwh": 1269.522,
+    "electricityTwh": 130.24,
+    "energyPerGdp": 1.782
+  },
+  {
+    "iso3": "ARE",
+    "year": 2017,
+    "energyTwh": 1211.888,
+    "electricityTwh": 134.47,
+    "energyPerGdp": 1.689
+  },
+  {
+    "iso3": "ARE",
+    "year": 2018,
+    "energyTwh": 1132.725,
+    "electricityTwh": 135.98,
+    "energyPerGdp": 1.558
+  },
+  {
+    "iso3": "ARE",
+    "year": 2019,
+    "energyTwh": 1216.958,
+    "electricityTwh": 138.44,
+    "energyPerGdp": 1.656
+  },
+  {
+    "iso3": "ARE",
+    "year": 2020,
+    "energyTwh": 1184.499,
+    "electricityTwh": 137.28,
+    "energyPerGdp": 1.696
+  },
+  {
+    "iso3": "GBR",
+    "year": 2000,
+    "energyTwh": 2664.116,
+    "electricityTwh": 391.23,
+    "energyPerGdp": 1.41
+  },
+  {
+    "iso3": "GBR",
+    "year": 2001,
+    "energyTwh": 2691.806,
+    "electricityTwh": 395.17,
+    "energyPerGdp": 1.388
+  },
+  {
+    "iso3": "GBR",
+    "year": 2002,
+    "energyTwh": 2630.84,
+    "electricityTwh": 395.65,
+    "energyPerGdp": 1.326
+  },
+  {
+    "iso3": "GBR",
+    "year": 2003,
+    "energyTwh": 2668.734,
+    "electricityTwh": 400.37,
+    "energyPerGdp": 1.301
+  },
+  {
+    "iso3": "GBR",
+    "year": 2004,
+    "energyTwh": 2690.652,
+    "electricityTwh": 401.41,
+    "energyPerGdp": 1.282
+  },
+  {
+    "iso3": "GBR",
+    "year": 2005,
+    "energyTwh": 2712.682,
+    "electricityTwh": 406.67,
+    "energyPerGdp": 1.255
+  },
+  {
+    "iso3": "GBR",
+    "year": 2006,
+    "energyTwh": 2678.337,
+    "electricityTwh": 404.79,
+    "energyPerGdp": 1.21
+  },
+  {
+    "iso3": "GBR",
+    "year": 2007,
+    "energyTwh": 2604.192,
+    "electricityTwh": 402.02,
+    "energyPerGdp": 1.148
+  },
+  {
+    "iso3": "GBR",
+    "year": 2008,
+    "energyTwh": 2558.816,
+    "electricityTwh": 399.98,
+    "energyPerGdp": 1.136
+  },
+  {
+    "iso3": "GBR",
+    "year": 2009,
+    "energyTwh": 2422.812,
+    "electricityTwh": 379.62,
+    "energyPerGdp": 1.126
+  },
+  {
+    "iso3": "GBR",
+    "year": 2010,
+    "energyTwh": 2475.146,
+    "electricityTwh": 384.72,
+    "energyPerGdp": 1.13
+  },
+  {
+    "iso3": "GBR",
+    "year": 2011,
+    "energyTwh": 2332.188,
+    "electricityTwh": 374.19,
+    "energyPerGdp": 1.049
+  },
+  {
+    "iso3": "GBR",
+    "year": 2012,
+    "energyTwh": 2375.146,
+    "electricityTwh": 375.73,
+    "energyPerGdp": 1.053
+  },
+  {
+    "iso3": "GBR",
+    "year": 2013,
+    "energyTwh": 2388.473,
+    "electricityTwh": 372.71,
+    "energyPerGdp": 1.04
+  },
+  {
+    "iso3": "GBR",
+    "year": 2014,
+    "energyTwh": 2255.708,
+    "electricityTwh": 358.6,
+    "energyPerGdp": 0.952
+  },
+  {
+    "iso3": "GBR",
+    "year": 2015,
+    "energyTwh": 2279.467,
+    "electricityTwh": 359.98,
+    "energyPerGdp": 0.939
+  },
+  {
+    "iso3": "GBR",
+    "year": 2016,
+    "energyTwh": 2246.922,
+    "electricityTwh": 356.93,
+    "energyPerGdp": 0.906
+  },
+  {
+    "iso3": "GBR",
+    "year": 2017,
+    "energyTwh": 2251.043,
+    "electricityTwh": 352.98,
+    "energyPerGdp": 0.886
+  },
+  {
+    "iso3": "GBR",
+    "year": 2018,
+    "energyTwh": 2246.424,
+    "electricityTwh": 352.87,
+    "energyPerGdp": 0.87
+  },
+  {
+    "iso3": "GBR",
+    "year": 2019,
+    "energyTwh": 2192.985,
+    "electricityTwh": 348.36,
+    "energyPerGdp": 0.836
+  },
+  {
+    "iso3": "GBR",
+    "year": 2020,
+    "energyTwh": 1982.843,
+    "electricityTwh": 328.55,
+    "energyPerGdp": 0.849
+  },
+  {
+    "iso3": "USA",
+    "year": 2000,
+    "energyTwh": 26546.236,
+    "electricityTwh": 3835.86,
+    "energyPerGdp": 2.05
+  },
+  {
+    "iso3": "USA",
+    "year": 2001,
+    "energyTwh": 25918.357,
+    "electricityTwh": 3749.6,
+    "energyPerGdp": 1.982
+  },
+  {
+    "iso3": "USA",
+    "year": 2002,
+    "energyTwh": 26297.27,
+    "electricityTwh": 3865.21,
+    "energyPerGdp": 1.976
+  },
+  {
+    "iso3": "USA",
+    "year": 2003,
+    "energyTwh": 26383.084,
+    "electricityTwh": 3875.36,
+    "energyPerGdp": 1.928
+  },
+  {
+    "iso3": "USA",
+    "year": 2004,
+    "energyTwh": 26899.117,
+    "electricityTwh": 3963.26,
+    "energyPerGdp": 1.894
+  },
+  {
+    "iso3": "USA",
+    "year": 2005,
+    "energyTwh": 26912.564,
+    "electricityTwh": 4059.77,
+    "energyPerGdp": 1.834
+  },
+  {
+    "iso3": "USA",
+    "year": 2006,
+    "energyTwh": 26699.963,
+    "electricityTwh": 4065.36,
+    "energyPerGdp": 1.772
+  },
+  {
+    "iso3": "USA",
+    "year": 2007,
+    "energyTwh": 27066.711,
+    "electricityTwh": 4173.82,
+    "energyPerGdp": 1.765
+  },
+  {
+    "iso3": "USA",
+    "year": 2008,
+    "energyTwh": 26407.25,
+    "electricityTwh": 4140.35,
+    "energyPerGdp": 1.727
+  },
+  {
+    "iso3": "USA",
+    "year": 2009,
+    "energyTwh": 25110.527,
+    "electricityTwh": 3973.87,
+    "energyPerGdp": 1.689
+  },
+  {
+    "iso3": "USA",
+    "year": 2010,
+    "energyTwh": 25953.547,
+    "electricityTwh": 4139.92,
+    "energyPerGdp": 1.703
+  },
+  {
+    "iso3": "USA",
+    "year": 2011,
+    "energyTwh": 25729.088,
+    "electricityTwh": 4126.12,
+    "energyPerGdp": 1.662
+  },
+  {
+    "iso3": "USA",
+    "year": 2012,
+    "energyTwh": 25047.367,
+    "electricityTwh": 4087.93,
+    "energyPerGdp": 1.582
+  },
+  {
+    "iso3": "USA",
+    "year": 2013,
+    "energyTwh": 25728.629,
+    "electricityTwh": 4113.49,
+    "energyPerGdp": 1.596
+  },
+  {
+    "iso3": "USA",
+    "year": 2014,
+    "energyTwh": 25995.914,
+    "electricityTwh": 4149.22,
+    "energyPerGdp": 1.576
+  },
+  {
+    "iso3": "USA",
+    "year": 2015,
+    "energyTwh": 25747.426,
+    "electricityTwh": 4150.66,
+    "energyPerGdp": 1.52
+  },
+  {
+    "iso3": "USA",
+    "year": 2016,
+    "energyTwh": 25727.051,
+    "electricityTwh": 4154.06,
+    "energyPerGdp": 1.494
+  },
+  {
+    "iso3": "USA",
+    "year": 2017,
+    "energyTwh": 25822.156,
+    "electricityTwh": 4108.62,
+    "energyPerGdp": 1.467
+  },
+  {
+    "iso3": "USA",
+    "year": 2018,
+    "energyTwh": 26768.988,
+    "electricityTwh": 4246.01,
+    "energyPerGdp": 1.477
+  },
+  {
+    "iso3": "USA",
+    "year": 2019,
+    "energyTwh": 26578.494,
+    "electricityTwh": 4197.42,
+    "energyPerGdp": 1.434
+  },
+  {
+    "iso3": "USA",
+    "year": 2020,
+    "energyTwh": 24630.395,
+    "electricityTwh": 4090.49,
+    "energyPerGdp": 1.366
+  },
+  {
+    "iso3": "VNM",
+    "year": 2000,
+    "energyTwh": 214.149,
+    "electricityTwh": 26.56,
+    "energyPerGdp": 0.972
+  },
+  {
+    "iso3": "VNM",
+    "year": 2001,
+    "energyTwh": 242.045,
+    "electricityTwh": 30.61,
+    "energyPerGdp": 1.031
+  },
+  {
+    "iso3": "VNM",
+    "year": 2002,
+    "energyTwh": 264.755,
+    "electricityTwh": 35.8,
+    "energyPerGdp": 1.056
+  },
+  {
+    "iso3": "VNM",
+    "year": 2003,
+    "energyTwh": 285.329,
+    "electricityTwh": 40.93,
+    "energyPerGdp": 1.064
+  },
+  {
+    "iso3": "VNM",
+    "year": 2004,
+    "energyTwh": 347.775,
+    "electricityTwh": 46.2,
+    "energyPerGdp": 1.207
+  },
+  {
+    "iso3": "VNM",
+    "year": 2005,
+    "energyTwh": 369.791,
+    "electricityTwh": 52.46,
+    "energyPerGdp": 1.197
+  },
+  {
+    "iso3": "VNM",
+    "year": 2006,
+    "energyTwh": 338.968,
+    "electricityTwh": 58.87,
+    "energyPerGdp": 1.029
+  },
+  {
+    "iso3": "VNM",
+    "year": 2007,
+    "energyTwh": 370.274,
+    "electricityTwh": 66.79,
+    "energyPerGdp": 1.053
+  },
+  {
+    "iso3": "VNM",
+    "year": 2008,
+    "energyTwh": 457.209,
+    "electricityTwh": 74.17,
+    "energyPerGdp": 1.233
+  },
+  {
+    "iso3": "VNM",
+    "year": 2009,
+    "energyTwh": 467.725,
+    "electricityTwh": 84.37,
+    "energyPerGdp": 1.2
+  },
+  {
+    "iso3": "VNM",
+    "year": 2010,
+    "energyTwh": 540.225,
+    "electricityTwh": 96.36,
+    "energyPerGdp": 1.306
+  },
+  {
+    "iso3": "VNM",
+    "year": 2011,
+    "energyTwh": 597.142,
+    "electricityTwh": 105.38,
+    "energyPerGdp": 1.362
+  },
+  {
+    "iso3": "VNM",
+    "year": 2012,
+    "energyTwh": 621.038,
+    "electricityTwh": 116.61,
+    "energyPerGdp": 1.343
+  },
+  {
+    "iso3": "VNM",
+    "year": 2013,
+    "energyTwh": 656.124,
+    "electricityTwh": 126.79,
+    "energyPerGdp": 1.344
+  },
+  {
+    "iso3": "VNM",
+    "year": 2014,
+    "energyTwh": 723.781,
+    "electricityTwh": 142.69,
+    "energyPerGdp": 1.393
+  },
+  {
+    "iso3": "VNM",
+    "year": 2015,
+    "energyTwh": 810.48,
+    "electricityTwh": 162.91,
+    "energyPerGdp": 1.458
+  },
+  {
+    "iso3": "VNM",
+    "year": 2016,
+    "energyTwh": 876.673,
+    "electricityTwh": 180.5,
+    "energyPerGdp": 1.478
+  },
+  {
+    "iso3": "VNM",
+    "year": 2017,
+    "energyTwh": 950.026,
+    "electricityTwh": 195.43,
+    "energyPerGdp": 1.498
+  },
+  {
+    "iso3": "VNM",
+    "year": 2018,
+    "energyTwh": 1078.912,
+    "electricityTwh": 218.8,
+    "energyPerGdp": 1.583
+  },
+  {
+    "iso3": "VNM",
+    "year": 2019,
+    "energyTwh": 1208.174,
+    "electricityTwh": 238.14,
+    "energyPerGdp": 1.651
+  },
+  {
+    "iso3": "VNM",
+    "year": 2020,
+    "energyTwh": 1228.728,
+    "electricityTwh": 245.51,
+    "energyPerGdp": 1.633
+  }
+]

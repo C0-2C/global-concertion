@@ -1,0 +1,2305 @@
+[
+  {
+    "iso3": "ARG",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 21.52,
+    "modelled": true
+  },
+  {
+    "iso3": "ARG",
+    "year": 2011,
+    "sector": "Agriculture",
+    "waterKm3": 27.93,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2001,
+    "sector": "Agriculture",
+    "waterKm3": 15.03,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2005,
+    "sector": "Agriculture",
+    "waterKm3": 12.24,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 9.587,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 10.5,
+    "modelled": false
+  },
+  {
+    "iso3": "AUT",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.1,
+    "modelled": false
+  },
+  {
+    "iso3": "AUT",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 0.0771,
+    "modelled": false
+  },
+  {
+    "iso3": "BGD",
+    "year": 2008,
+    "sector": "Agriculture",
+    "waterKm3": 31.5,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.0382,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 0.0369,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 0.036,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2015,
+    "sector": "Agriculture",
+    "waterKm3": 0.045,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2006,
+    "sector": "Agriculture",
+    "waterKm3": 31.7,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 44.9,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 39.43,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 2.322,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 4.749,
+    "modelled": true
+  },
+  {
+    "iso3": "CAN",
+    "year": 2015,
+    "sector": "Agriculture",
+    "waterKm3": 2.639,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 378.4,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 360,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 388,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2015,
+    "sector": "Agriculture",
+    "waterKm3": 385.2,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.1652,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 0.1175,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 0.1863,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 0.3267,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 59,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 61.5,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 61.35,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 4.291,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 3.933,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 2.913,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 3.113,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 1.14,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 0.1317,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 0.2109,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 0.2997,
+    "modelled": false
+  },
+  {
+    "iso3": "IND",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 558.4,
+    "modelled": true
+  },
+  {
+    "iso3": "IND",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 688,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 92.76,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 189.7,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 1.021,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2004,
+    "sector": "Agriculture",
+    "waterKm3": 1.129,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 1.1,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 1.249,
+    "modelled": false
+  },
+  {
+    "iso3": "ITA",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 20.01,
+    "modelled": true
+  },
+  {
+    "iso3": "ITA",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 12.89,
+    "modelled": true
+  },
+  {
+    "iso3": "ITA",
+    "year": 2013,
+    "sector": "Agriculture",
+    "waterKm3": 17,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 56.05,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 54.5,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2009,
+    "sector": "Agriculture",
+    "waterKm3": 54.43,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 56.1,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 60.57,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 63.35,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 66.8,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.0526,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 0.0719,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 0.0602,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 0.0765,
+    "modelled": false
+  },
+  {
+    "iso3": "NGA",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 5.51,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2004,
+    "sector": "Agriculture",
+    "waterKm3": 5.51,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 5.51,
+    "modelled": true
+  },
+  {
+    "iso3": "NOR",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.808,
+    "modelled": false
+  },
+  {
+    "iso3": "NOR",
+    "year": 2006,
+    "sector": "Agriculture",
+    "waterKm3": 0.8449,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 67.19,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 67.91,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 67.97,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 1.108,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 1.122,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 1.102,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 1.018,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 16.1,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2003,
+    "sector": "Agriculture",
+    "waterKm3": 15.96,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2001,
+    "sector": "Agriculture",
+    "waterKm3": 13.2,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 18.66,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2006,
+    "sector": "Agriculture",
+    "waterKm3": 20.83,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 17.51,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 19.2,
+    "modelled": false
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 7.836,
+    "modelled": false
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 11.39,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 23.04,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 23.18,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 25.47,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 20.36,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 0.135,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 0.107,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 0.098,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2015,
+    "sector": "Agriculture",
+    "waterKm3": 0.075,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 0.05,
+    "modelled": true
+  },
+  {
+    "iso3": "CHE",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 0.1601,
+    "modelled": false
+  },
+  {
+    "iso3": "THA",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 51.79,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 31.5,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2003,
+    "sector": "Agriculture",
+    "waterKm3": 29.6,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 43.78,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2017,
+    "sector": "Agriculture",
+    "waterKm3": 50.05,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 2.279,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2005,
+    "sector": "Agriculture",
+    "waterKm3": 3.312,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2002,
+    "sector": "Agriculture",
+    "waterKm3": 1.308,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2007,
+    "sector": "Agriculture",
+    "waterKm3": 1.33,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2012,
+    "sector": "Agriculture",
+    "waterKm3": 1.049,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2016,
+    "sector": "Agriculture",
+    "waterKm3": 1.183,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2000,
+    "sector": "Agriculture",
+    "waterKm3": 196.5,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2005,
+    "sector": "Agriculture",
+    "waterKm3": 191.9,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2010,
+    "sector": "Agriculture",
+    "waterKm3": 175.1,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2015,
+    "sector": "Agriculture",
+    "waterKm3": 176.2,
+    "modelled": false
+  },
+  {
+    "iso3": "VNM",
+    "year": 2005,
+    "sector": "Agriculture",
+    "waterKm3": 77.75,
+    "modelled": false
+  },
+  {
+    "iso3": "ARG",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 3.975,
+    "modelled": true
+  },
+  {
+    "iso3": "ARG",
+    "year": 2011,
+    "sector": "Industry",
+    "waterKm3": 4,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2001,
+    "sector": "Industry",
+    "waterKm3": 2.227,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 2.332,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 2.688,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 2.662,
+    "modelled": false
+  },
+  {
+    "iso3": "AUT",
+    "year": 2008,
+    "sector": "Industry",
+    "waterKm3": 2.695,
+    "modelled": false
+  },
+  {
+    "iso3": "BGD",
+    "year": 2008,
+    "sector": "Industry",
+    "waterKm3": 0.77,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 5.964,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 5.45,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2009,
+    "sector": "Industry",
+    "waterKm3": 5.256,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2015,
+    "sector": "Industry",
+    "waterKm3": 3.21,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2006,
+    "sector": "Industry",
+    "waterKm3": 10.14,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 12.72,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 9.511,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 31.57,
+    "modelled": true
+  },
+  {
+    "iso3": "CAN",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 33.12,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2015,
+    "sector": "Industry",
+    "waterKm3": 28.07,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 113.9,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 140.3,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 142.4,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2015,
+    "sector": "Industry",
+    "waterKm3": 133.5,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 0.0619,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 0.0423,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 0.141,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 0.0329,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 4,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 1.2,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 5.4,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 22.11,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 21.79,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 19.77,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 18.15,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2001,
+    "sector": "Industry",
+    "waterKm3": 32.6,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 19.75,
+    "modelled": false
+  },
+  {
+    "iso3": "IND",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 10,
+    "modelled": false
+  },
+  {
+    "iso3": "IND",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 17,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 7.398,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 24.65,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 9.135,
+    "modelled": false
+  },
+  {
+    "iso3": "IRL",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 0.051,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 0.122,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2004,
+    "sector": "Industry",
+    "waterKm3": 0.113,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 0.13,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 0.072,
+    "modelled": false
+  },
+  {
+    "iso3": "ITA",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 16.29,
+    "modelled": true
+  },
+  {
+    "iso3": "ITA",
+    "year": 2013,
+    "sector": "Industry",
+    "waterKm3": 7.7,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 12.32,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 12.78,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2009,
+    "sector": "Industry",
+    "waterKm3": 11.61,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 6.9,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 7.22,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 7.403,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 6.814,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2001,
+    "sector": "Industry",
+    "waterKm3": 7.558,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 9.629,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 9.446,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 14.74,
+    "modelled": false
+  },
+  {
+    "iso3": "NGA",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 1.554,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 1.965,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 1.965,
+    "modelled": true
+  },
+  {
+    "iso3": "NOR",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 1.233,
+    "modelled": false
+  },
+  {
+    "iso3": "NOR",
+    "year": 2009,
+    "sector": "Industry",
+    "waterKm3": 1.071,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 2.907,
+    "modelled": true
+  },
+  {
+    "iso3": "PHL",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 7.348,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 9.037,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 15.85,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 7.651,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 7.035,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 4.45,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2001,
+    "sector": "Industry",
+    "waterKm3": 39.6,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 28.04,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 0.2897,
+    "modelled": true
+  },
+  {
+    "iso3": "SAU",
+    "year": 2006,
+    "sector": "Industry",
+    "waterKm3": 0.71,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 0.843,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 1,
+    "modelled": false
+  },
+  {
+    "iso3": "SGP",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 0.994,
+    "modelled": true
+  },
+  {
+    "iso3": "SGP",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 1.221,
+    "modelled": true
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 1.052,
+    "modelled": false
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 4.1,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 7.447,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 6.495,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 6.572,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 5.966,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2002,
+    "sector": "Industry",
+    "waterKm3": 1.503,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 1.523,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 1.572,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2015,
+    "sector": "Industry",
+    "waterKm3": 1.345,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 0.6427,
+    "modelled": false
+  },
+  {
+    "iso3": "THA",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 2.777,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 1.47,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2004,
+    "sector": "Industry",
+    "waterKm3": 1.224,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 1.792,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2017,
+    "sector": "Industry",
+    "waterKm3": 2.898,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 0.1113,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 0.069,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 7.19,
+    "modelled": true
+  },
+  {
+    "iso3": "GBR",
+    "year": 2007,
+    "sector": "Industry",
+    "waterKm3": 1.193,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2012,
+    "sector": "Industry",
+    "waterKm3": 1.122,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2016,
+    "sector": "Industry",
+    "waterKm3": 1.01,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 298.8,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 305.1,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2010,
+    "sector": "Industry",
+    "waterKm3": 248.4,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2015,
+    "sector": "Industry",
+    "waterKm3": 209.7,
+    "modelled": false
+  },
+  {
+    "iso3": "VNM",
+    "year": 2000,
+    "sector": "Industry",
+    "waterKm3": 3.263,
+    "modelled": true
+  },
+  {
+    "iso3": "VNM",
+    "year": 2005,
+    "sector": "Industry",
+    "waterKm3": 3.074,
+    "modelled": false
+  },
+  {
+    "iso3": "ARG",
+    "year": 2011,
+    "sector": "Services",
+    "waterKm3": 5.85,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2001,
+    "sector": "Services",
+    "waterKm3": 4.443,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 4.191,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 3.744,
+    "modelled": false
+  },
+  {
+    "iso3": "AUS",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 3.392,
+    "modelled": false
+  },
+  {
+    "iso3": "AUT",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 0.72,
+    "modelled": false
+  },
+  {
+    "iso3": "BGD",
+    "year": 2008,
+    "sector": "Services",
+    "waterKm3": 3.6,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 0.7358,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 0.7304,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 0.725,
+    "modelled": false
+  },
+  {
+    "iso3": "BEL",
+    "year": 2015,
+    "sector": "Services",
+    "waterKm3": 0.739,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2006,
+    "sector": "Services",
+    "waterKm3": 16.23,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 17.21,
+    "modelled": false
+  },
+  {
+    "iso3": "BRA",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 16.74,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 5.878,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2011,
+    "sector": "Services",
+    "waterKm3": 5.124,
+    "modelled": false
+  },
+  {
+    "iso3": "CAN",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 4.888,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 57.5,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 71,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 72.9,
+    "modelled": false
+  },
+  {
+    "iso3": "CHN",
+    "year": 2015,
+    "sector": "Services",
+    "waterKm3": 79.4,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 0.4408,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 0.411,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 0.4012,
+    "modelled": false
+  },
+  {
+    "iso3": "DNK",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 0.3815,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 5.3,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 9.6,
+    "modelled": false
+  },
+  {
+    "iso3": "EGY",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 10.75,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 5.966,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 5.683,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 5.38,
+    "modelled": false
+  },
+  {
+    "iso3": "FRA",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 5.175,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2001,
+    "sector": "Services",
+    "waterKm3": 5.409,
+    "modelled": false
+  },
+  {
+    "iso3": "DEU",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 4.388,
+    "modelled": false
+  },
+  {
+    "iso3": "IND",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 42,
+    "modelled": false
+  },
+  {
+    "iso3": "IND",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 56,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 13.13,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 13.99,
+    "modelled": false
+  },
+  {
+    "iso3": "IDN",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 23.8,
+    "modelled": false
+  },
+  {
+    "iso3": "IRL",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 0.58,
+    "modelled": false
+  },
+  {
+    "iso3": "IRL",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 0.679,
+    "modelled": false
+  },
+  {
+    "iso3": "IRL",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 0.628,
+    "modelled": false
+  },
+  {
+    "iso3": "IRL",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 0.631,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 0.688,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2004,
+    "sector": "Services",
+    "waterKm3": 0.712,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 0.689,
+    "modelled": false
+  },
+  {
+    "iso3": "ISR",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 0.983,
+    "modelled": false
+  },
+  {
+    "iso3": "ITA",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 8.942,
+    "modelled": false
+  },
+  {
+    "iso3": "ITA",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 9.451,
+    "modelled": false
+  },
+  {
+    "iso3": "ITA",
+    "year": 2015,
+    "sector": "Services",
+    "waterKm3": 9.488,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 16.28,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 15.7,
+    "modelled": false
+  },
+  {
+    "iso3": "JPN",
+    "year": 2009,
+    "sector": "Services",
+    "waterKm3": 15.41,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 9.6,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 11.16,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 11.98,
+    "modelled": false
+  },
+  {
+    "iso3": "MEX",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 14.23,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2001,
+    "sector": "Services",
+    "waterKm3": 1.303,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 1.248,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 1.217,
+    "modelled": false
+  },
+  {
+    "iso3": "NLD",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 1.26,
+    "modelled": false
+  },
+  {
+    "iso3": "NGA",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 3.242,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 4.099,
+    "modelled": true
+  },
+  {
+    "iso3": "NGA",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 5,
+    "modelled": true
+  },
+  {
+    "iso3": "NOR",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 0.808,
+    "modelled": false
+  },
+  {
+    "iso3": "NOR",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 0.9482,
+    "modelled": false
+  },
+  {
+    "iso3": "NOR",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 0.816,
+    "modelled": false
+  },
+  {
+    "iso3": "NOR",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 0.7753,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 5.406,
+    "modelled": true
+  },
+  {
+    "iso3": "PHL",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 6.958,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 7.301,
+    "modelled": false
+  },
+  {
+    "iso3": "PHL",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 8.929,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 2.031,
+    "modelled": false
+  },
+  {
+    "iso3": "POL",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 2.028,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 8.613,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 6.924,
+    "modelled": false
+  },
+  {
+    "iso3": "KOR",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 6.672,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2001,
+    "sector": "Services",
+    "waterKm3": 13.4,
+    "modelled": false
+  },
+  {
+    "iso3": "RUS",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 17.71,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 2.277,
+    "modelled": true
+  },
+  {
+    "iso3": "SAU",
+    "year": 2006,
+    "sector": "Services",
+    "waterKm3": 2.13,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 2.527,
+    "modelled": false
+  },
+  {
+    "iso3": "SAU",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 3.15,
+    "modelled": false
+  },
+  {
+    "iso3": "SGP",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 0.8771,
+    "modelled": true
+  },
+  {
+    "iso3": "SGP",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 1.078,
+    "modelled": true
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 3.904,
+    "modelled": false
+  },
+  {
+    "iso3": "ZAF",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 3.89,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 5.448,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 5.898,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 4.599,
+    "modelled": false
+  },
+  {
+    "iso3": "ESP",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 4.89,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 1.038,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 1,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 1.019,
+    "modelled": false
+  },
+  {
+    "iso3": "SWE",
+    "year": 2015,
+    "sector": "Services",
+    "waterKm3": 0.955,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 1.069,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2006,
+    "sector": "Services",
+    "waterKm3": 0.981,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 1.202,
+    "modelled": false
+  },
+  {
+    "iso3": "CHE",
+    "year": 2017,
+    "sector": "Services",
+    "waterKm3": 0.931,
+    "modelled": false
+  },
+  {
+    "iso3": "THA",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 2.739,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 4.813,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2006,
+    "sector": "Services",
+    "waterKm3": 5.164,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 4.936,
+    "modelled": false
+  },
+  {
+    "iso3": "TUR",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 5.839,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 0.5138,
+    "modelled": false
+  },
+  {
+    "iso3": "ARE",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 0.617,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2002,
+    "sector": "Services",
+    "waterKm3": 7.312,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2007,
+    "sector": "Services",
+    "waterKm3": 5.99,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2012,
+    "sector": "Services",
+    "waterKm3": 5.828,
+    "modelled": false
+  },
+  {
+    "iso3": "GBR",
+    "year": 2016,
+    "sector": "Services",
+    "waterKm3": 6.227,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 64,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 65.44,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2010,
+    "sector": "Services",
+    "waterKm3": 62.09,
+    "modelled": false
+  },
+  {
+    "iso3": "USA",
+    "year": 2015,
+    "sector": "Services",
+    "waterKm3": 58.39,
+    "modelled": false
+  },
+  {
+    "iso3": "VNM",
+    "year": 2000,
+    "sector": "Services",
+    "waterKm3": 1.051,
+    "modelled": true
+  },
+  {
+    "iso3": "VNM",
+    "year": 2005,
+    "sector": "Services",
+    "waterKm3": 1.206,
+    "modelled": false
+  }
+]

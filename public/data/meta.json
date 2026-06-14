@@ -1,0 +1,251 @@
+{
+  "generatedAt": "2026-06-14T17:35:19.033Z",
+  "yearRange": {
+    "min": 2000,
+    "max": 2020
+  },
+  "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "sectors": [
+    "Agriculture",
+    "Industry",
+    "Services"
+  ],
+  "regions": [
+    "East Asia & Pacific",
+    "Europe & Central Asia",
+    "Latin America & Caribbean",
+    "Middle East, North Africa, Afghanistan & Pakistan",
+    "North America",
+    "South Asia",
+    "Sub-Saharan Africa"
+  ],
+  "countries": [
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "region": "Latin America & Caribbean"
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "region": "South Asia"
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "region": "Latin America & Caribbean"
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "region": "North America"
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt, Arab Rep.",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan"
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "HKG",
+      "name": "Hong Kong SAR, China",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "region": "South Asia"
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan"
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "KOR",
+      "name": "Korea, Rep.",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "region": "Latin America & Caribbean"
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "region": "Sub-Saharan Africa"
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russian Federation",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan"
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "region": "Sub-Saharan Africa"
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "region": "East Asia & Pacific"
+    },
+    {
+      "iso3": "TUR",
+      "name": "Turkiye",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan"
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "region": "Europe & Central Asia"
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "region": "North America"
+    },
+    {
+      "iso3": "VNM",
+      "name": "Viet Nam",
+      "region": "East Asia & Pacific"
+    }
+  ],
+  "sources": {
+    "economy": "World Bank Indicators API (NY.GDP.MKTP.CD, NV.AGR/IND/SRV.TOTL.ZS)",
+    "energy": "Our World in Data energy (primary_energy_consumption, electricity_demand) — country-level, not split by sector",
+    "water": "FAO AQUASTAT water withdrawal by sector (agricultural/industrial/municipal)"
+  }
+}
